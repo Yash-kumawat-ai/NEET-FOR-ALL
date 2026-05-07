@@ -16,15 +16,15 @@ import {
 import { cn } from "@/lib/utils"
 
 export const navItems = [
-  { label: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
-  { label: "Syllabus", href: "/syllabus", icon: GitFork },
-  { label: "Timetable", href: "/timetable", icon: CalendarDays },
-  { label: "Quizzes", href: "/quiz", icon: Brain },
-  { label: "Flashcards", href: "/flashcards", icon: Layers },
-  { label: "Revision Lab", href: "/revision-lab", icon: RotateCcw },
-  { label: "Analytics", href: "/analytics", icon: LineChart },
-  { label: "Leaderboard", href: "/leaderboard", icon: Trophy },
-  { label: "Profile", href: "/profile", icon: User },
+  { label: "Dashboard", href: "/dashboard", icon: LayoutDashboard, exact: true },
+  { label: "Syllabus", href: "/dashboard/syllabus", icon: GitFork },
+  { label: "Timetable", href: "/dashboard/timetable", icon: CalendarDays },
+  { label: "Quizzes", href: "/dashboard/quiz", icon: Brain },
+  { label: "Flashcards", href: "/dashboard/flashcards", icon: Layers },
+  { label: "Revision Lab", href: "/dashboard/revision-lab", icon: RotateCcw },
+  { label: "Analytics", href: "/dashboard/analytics", icon: LineChart },
+  { label: "Leaderboard", href: "/dashboard/leaderboard", icon: Trophy },
+  { label: "Profile", href: "/dashboard/profile", icon: User },
 ]
 
 interface SidebarNavProps {
@@ -41,8 +41,9 @@ export function SidebarNav({ onNavigate, className }: SidebarNavProps) {
     >
       {navItems.map((item) => {
         const Icon = item.icon
-        const active =
-          pathname === item.href || pathname?.startsWith(item.href + "/")
+        const active = item.exact
+          ? pathname === item.href
+          : pathname === item.href || pathname?.startsWith(item.href + "/")
         return (
           <Link
             key={item.href}

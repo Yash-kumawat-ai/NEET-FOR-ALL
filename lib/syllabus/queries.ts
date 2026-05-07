@@ -1,0 +1,233 @@
+import { createClient } from "@/lib/supabase/server"
+
+export type Subject = {
+  id: string
+  slug: string
+  name: string
+  color: string
+  icon: string | null
+  position: number
+}
+
+export type Chapter = {
+  id: string
+  slug: string
+  name: string
+  class_level: 11 | 12
+  neet_weightage: number
+  position: number
+  subject_id: string
+}
+
+export type Topic = {
+  id: string
+  slug: string
+  name: string
+  summary: string | null
+  estimated_minutes: number | null
+  difficulty: number
+  neet_weightage: number
+  position: number
+  chapter_id: string
+}
+
+export type TopicProgressRow = {
+  topic_id: string
+  status: "not_started" | "learning" | "revising" | "mastered"
+  mastery: number
+  last_studied_at: string | null
+}
+
+export async function getSubjects(): Promise<Subject[]> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("subjects")
+    .select("id, slug, name, color, icon, position")
+    .order("position", { ascending: true })
+  if (error) throw error
+  return (data ?? []) as Subject[]
+}
+
+export async function getSubjectBySlug(slug: string): Promise<Subject | null> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("subjects")
+    .select("id, slug, name, color, icon, position")
+    .eq("slug", slug)
+    .maybeSingle()
+  if (error) throw error
+  return data as Subject | null
+}
+
+export async function getChaptersForSubject(subjectId: string): Promise<Chapter[]> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("chapters")
+    .select("id, slug, name, class_level, neet_weightage, position, subject_id")
+    .eq("subject_id", subjectId)
+    .order("position", { ascending: true })
+  if (error) throw error
+  return (data ?? []) as Chapter[]
+}
+
+export async function getChapterBySlug(
+  subjectId: string,
+  chapterSlug: string,
+): Promise<Chapter | null> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("chapters")
+    .select("id, slug, name, class_level, neet_weightage, position, subject_id")
+    .eq("subject_id", subjectId)
+    .eq("slug", chapterSlug)
+    .maybeSingle()
+  if (error) throw error
+  return data as Chapter | null
+}
+
+export async function getTopicsForChapter(chapterId: string): Promise<Topic[]> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("topics")
+    .select(
+      "id, slug, name, summary, estimated_minutes, difficulty, neet_weightage, position, chapter_id",
+    )
+    .eq("chapter_id", chapterId)
+    .order("position", { ascending: true })
+  if (error) throw error
+  return (data ?? []) as Topic[]
+}
+
+export async function getTopicBySlug(
+  chapterId: string,
+  topicSlug: string,
+): Promise<Topic | null> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("topics")
+    .select(
+      "id, slug, name, summary, estimated_minutes, difficulty, neet_weightage, position, chapter_id",
+    )
+    .eq("chapter_id", chapterId)
+    .eq("slug", topicSlug)
+    .maybeSingle()
+  if (error) throw error
+  return data as Topic | null
+}
+
+export async function getChapterTopicCounts(
+  chapterIds: string[],
+): Promise<Map<string, number>> {
+  const map = new Map<string, number>()
+  if (chapterIds.length === 0) return map
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("topics")
+    .select("chapter_id")
+    .in("chapter_id", chapterIds)
+  if (error) throw error
+  for (const row of data ?? []) {
+    map.set(row.chapter_id, (map.get(row.chapter_id) ?? 0) + 1)
+  }
+  return map
+}
+
+export async function getProgressForTopics(
+  userId: string,
+  topicIds: string[],
+): Promise<Map<string, TopicProgressRow>> {
+  const map = new Map<string, TopicProgressRow>()
+  if (topicIds.length === 0) return map
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("topic_progress")
+    .select("topic_id, status, mastery, last_studied_at")
+    .eq("user_id", userId)
+    .in("topic_id", topicIds)
+  if (error) throw error
+  for (const row of (data ?? []) as TopicProgressRow[]) {
+    map.set(row.topic_id, row)
+  }
+  return map
+}
+
+export async function getProgressForTopic(
+  userId: string,
+  topicId: string,
+): Promise<TopicProgressRow | null> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("topic_progress")
+    .select("topic_id, status, mastery, last_studied_at")
+    .eq("user_id", userId)
+    .eq("topic_id", topicId)
+    .maybeSingle()
+  if (error) throw error
+  return data as TopicProgressRow | null
+}
+
+export async function getTopicQuestions(topicId: string) {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("questions")
+    .select("id, body, difficulty, source, options, correct_option, explanation")
+    .eq("topic_id", topicId)
+    .order("difficulty", { ascending: true })
+    .limit(20)
+  if (error) throw error
+  return data ?? []
+}
+
+export async function getTopicPyqYears(topicId: string): Promise<number[]> {
+  const supabase = await createClient()
+  const { data, error } = await supabase
+    .from("questions")
+    .select("id, pyqs(exam_year)")
+    .eq("topic_id", topicId)
+  if (error) throw error
+  const years = new Set<number>()
+  for (const q of (data ?? []) as { pyqs?: { exam_year: number }[] | null }[]) {
+    for (const p of q.pyqs ?? []) years.add(p.exam_year)
+  }
+  return [...years].sort((a, b) => b - a)
+}
+
+export function subjectAccent(color: string) {
+  switch (color) {
+    case "gold":
+      return {
+        text: "#ffc947",
+        bg: "rgba(255,201,71,0.10)",
+        border: "rgba(255,201,71,0.30)",
+        soft: "rgba(255,201,71,0.06)",
+      }
+    case "green":
+      return {
+        text: "#00ff88",
+        bg: "rgba(0,255,136,0.10)",
+        border: "rgba(0,255,136,0.28)",
+        soft: "rgba(0,255,136,0.06)",
+      }
+    case "cyan":
+    default:
+      return {
+        text: "#00e5ff",
+        bg: "rgba(0,229,255,0.10)",
+        border: "rgba(0,229,255,0.30)",
+        soft: "rgba(0,229,255,0.06)",
+      }
+  }
+}
+
+export function statusBadge(status: TopicProgressRow["status"] | undefined) {
+  switch (status) {
+    case "mastered":
+      return { label: "Mastered", color: "var(--success)" }
+    case "revising":
+      return { label: "Revising", color: "var(--accent)" }
+    case "learning":
+      return { label: "Learning", color: "var(--primary)" }
+    default:
+      return { label: "Not started", color: "var(--muted-foreground)" }
+  }
+}

@@ -44,7 +44,7 @@ export function RevisionLabCard() {
           </p>
         </div>
         <Link
-          href="/revision-lab"
+          href="/dashboard/revision-lab"
           className="inline-flex h-9 items-center gap-1.5 rounded-md border border-[#00e5ff]/40 px-3 text-xs font-medium text-[#00e5ff] transition-colors hover:bg-[#00e5ff]/10"
         >
           Start session

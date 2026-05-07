@@ -80,7 +80,7 @@ export function Topbar({ user }: TopbarProps) {
 
       {/* Streak chip */}
       <Link
-        href="/profile"
+        href="/dashboard/profile"
         className="hidden items-center gap-1.5 rounded-full border border-[#ff4d6d]/30 bg-[#ff4d6d]/10 px-2.5 py-1 sm:inline-flex"
         aria-label={`${user.streak} day study streak`}
       >
@@ -92,7 +92,7 @@ export function Topbar({ user }: TopbarProps) {
 
       {/* XP chip */}
       <Link
-        href="/profile"
+        href="/dashboard/profile"
         className="inline-flex items-center gap-1.5 rounded-full border border-[#ffc947]/30 bg-[#ffc947]/10 px-2.5 py-1"
         aria-label={`Level ${user.level}, ${user.xp} XP`}
       >
@@ -134,10 +134,10 @@ export function Topbar({ user }: TopbarProps) {
           </DropdownMenuLabel>
           <DropdownMenuSeparator />
           <DropdownMenuItem asChild>
-            <Link href="/profile">Profile</Link>
+            <Link href="/dashboard/profile">Profile</Link>
           </DropdownMenuItem>
           <DropdownMenuItem asChild>
-            <Link href="/analytics">Analytics</Link>
+            <Link href="/dashboard/analytics">Analytics</Link>
           </DropdownMenuItem>
           <DropdownMenuSeparator />
           <DropdownMenuItem asChild>

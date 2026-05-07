@@ -41,7 +41,7 @@ export function TodaysPlan() {
           </p>
         </div>
         <Link
-          href="/timetable"
+          href="/dashboard/timetable"
           className="inline-flex items-center gap-1 text-xs font-medium text-[#00e5ff] hover:underline"
         >
           Open timetable

@@ -1,20 +1,20 @@
 import type { Metadata, Viewport } from "next"
-import { Orbitron, Outfit, JetBrains_Mono } from "next/font/google"
+import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Toaster } from "sonner"
 import "./globals.css"
 
-const outfit = Outfit({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-outfit",
+  variable: "--font-inter",
   display: "swap",
 })
 
-const orbitron = Orbitron({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-orbitron",
+  variable: "--font-space-grotesk",
   display: "swap",
-  weight: ["500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
 })
 
 const jetbrains = JetBrains_Mono({
@@ -52,7 +52,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${outfit.variable} ${orbitron.variable} ${jetbrains.variable} bg-background`}
+      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrains.variable} bg-background`}
     >
       <body className="font-sans antialiased min-h-svh text-foreground">
         <div className="lab-bg" aria-hidden="true" />
