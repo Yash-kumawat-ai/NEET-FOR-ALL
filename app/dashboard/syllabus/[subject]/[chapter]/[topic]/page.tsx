@@ -9,10 +9,12 @@ import {
   getProgressForTopic,
   getTopicQuestions,
   getTopicPyqYears,
+  isTopicBookmarked,
   subjectAccent,
 } from "@/lib/syllabus/queries"
 import { SyllabusBreadcrumbs } from "@/components/syllabus/breadcrumbs"
 import { ProgressControls } from "@/components/syllabus/progress-controls"
+import { BookmarkButton } from "@/components/syllabus/bookmark-button"
 import { Card } from "@/components/ui/card"
 
 export async function generateMetadata({
@@ -59,10 +61,11 @@ export default async function TopicPage({
     data: { user },
   } = await supabase.auth.getUser()
 
-  const [progress, questions, pyqYears] = await Promise.all([
+  const [progress, questions, pyqYears, bookmarked] = await Promise.all([
     user ? getProgressForTopic(user.id, topic.id) : Promise.resolve(null),
     getTopicQuestions(topic.id),
     getTopicPyqYears(topic.id),
+    user ? isTopicBookmarked(user.id, topic.id) : Promise.resolve(false),
   ])
 
   const initialStatus = progress?.status ?? "learning"
@@ -92,22 +95,27 @@ export default async function TopicPage({
             style={{ background: accent.bg }}
           />
           <div className="relative space-y-4">
-            <div className="flex flex-wrap items-center gap-2">
-              <span
-                className="inline-flex items-center rounded-full border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider"
-                style={{
-                  borderColor: accent.border,
-                  color: accent.text,
-                }}
-              >
-                {subject.name}
-              </span>
-              <span
-                className="inline-flex items-center rounded-full border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
-                style={{ borderColor: "var(--border)" }}
-              >
-                {chapter.name}
-              </span>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <span
+                  className="inline-flex items-center rounded-full border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider"
+                  style={{
+                    borderColor: accent.border,
+                    color: accent.text,
+                  }}
+                >
+                  {subject.name}
+                </span>
+                <span
+                  className="inline-flex items-center rounded-full border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
+                  style={{ borderColor: "var(--border)" }}
+                >
+                  {chapter.name}
+                </span>
+              </div>
+              {user && (
+                <BookmarkButton topicId={topic.id} alreadyBookmarked={bookmarked} />
+              )}
             </div>
 
             <h1 className="font-display text-3xl font-semibold tracking-tight text-balance sm:text-4xl">

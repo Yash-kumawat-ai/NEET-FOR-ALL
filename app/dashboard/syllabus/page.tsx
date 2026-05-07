@@ -3,9 +3,11 @@ import {
   getSubjects,
   getChaptersForSubject,
   getProgressForTopics,
+  getSyllabusSearchIndex,
 } from "@/lib/syllabus/queries"
 import { SubjectCard } from "@/components/syllabus/subject-card"
 import { SyllabusBreadcrumbs } from "@/components/syllabus/breadcrumbs"
+import { SyllabusSearch } from "@/components/syllabus/syllabus-search"
 
 export const metadata = {
   title: "Syllabus — NEET-LAB",
@@ -19,6 +21,7 @@ export default async function SyllabusIndexPage() {
   } = await supabase.auth.getUser()
 
   const subjects = await getSubjects()
+  const searchItems = await getSyllabusSearchIndex()
 
   // Compute per-subject stats: chapter count, topic count, total weightage, mastery
   const subjectStats = await Promise.all(
@@ -89,6 +92,8 @@ export default async function SyllabusIndexPage() {
             />
           </div>
         </div>
+
+        <SyllabusSearch items={searchItems} />
       </div>
 
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
