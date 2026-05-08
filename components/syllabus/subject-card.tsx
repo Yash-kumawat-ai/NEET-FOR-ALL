@@ -3,7 +3,10 @@ import { Atom, FlaskConical, Dna, ArrowUpRight } from "lucide-react"
 import { Card } from "@/components/ui/card"
 import { subjectAccent, type Subject } from "@/lib/syllabus/queries"
 
-const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
+const iconMap: Record<
+  string,
+  React.ComponentType<{ className?: string; style?: React.CSSProperties }>
+> = {
   atom: Atom,
   flask: FlaskConical,
   dna: Dna,

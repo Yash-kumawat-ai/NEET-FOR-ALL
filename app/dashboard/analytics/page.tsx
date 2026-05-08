@@ -12,7 +12,7 @@ import {
   getMistakeDistribution,
   getMasteryHeatmap,
 } from "@/lib/intelligence/analytics-queries"
-import { computeCalibrationReport } from "@/lib/intelligence/confidence"
+import { getCalibrationReport } from "@/lib/intelligence/confidence"
 
 export const metadata = {
   title: "Analytics · NEET Lab",

@@ -68,7 +68,11 @@ export default async function TopicPage({
     user ? isTopicBookmarked(user.id, topic.id) : Promise.resolve(false),
   ])
 
-  const initialStatus = progress?.status ?? "learning"
+  // ProgressControls only accepts learning/revising/mastered;
+  // a "not_started" topic surfaces as "learning" until the user picks otherwise.
+  const rawStatus = progress?.status ?? "learning"
+  const initialStatus =
+    rawStatus === "not_started" ? "learning" : rawStatus
 
   return (
     <div className="space-y-8">

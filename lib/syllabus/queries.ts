@@ -234,7 +234,7 @@ export async function getSyllabusSearchIndex(): Promise<SearchItem[]> {
     })
   }
 
-  for (const c of (chapters ?? []) as {
+  for (const c of (chapters ?? []) as unknown as {
     slug: string
     name: string
     subject: { slug: string; name: string; color: string }
@@ -248,7 +248,7 @@ export async function getSyllabusSearchIndex(): Promise<SearchItem[]> {
     })
   }
 
-  for (const t of (topics ?? []) as {
+  for (const t of (topics ?? []) as unknown as {
     slug: string
     name: string
     chapter: {
