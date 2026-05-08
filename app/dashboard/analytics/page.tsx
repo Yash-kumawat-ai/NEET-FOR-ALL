@@ -31,7 +31,7 @@ export default async function AnalyticsPage() {
     getAccuracyTrend(user.id, 20),
     getSubjectMix(user.id),
     getMistakeDistribution(user.id),
-    computeCalibrationReport(user.id),
+    getCalibrationReport(user.id),
     getMasteryHeatmap(user.id),
   ])
 
