@@ -1,33 +1,33 @@
 import Link from "next/link"
-import { Zap, Brain, Layers, Sparkles, ArrowRight } from "lucide-react"
+import { Zap, Brain, Dna, RotateCcw, ArrowRight } from "lucide-react"
 
 const actions = [
   {
-    title: "Quick Quiz",
-    sub: "10 Qs · 10 min",
-    href: "/dashboard/quiz?mode=quick",
+    title: "Adaptive quiz",
+    sub: "Smart difficulty",
+    href: "/dashboard/quiz/new?mode=adaptive",
     icon: Zap,
     color: "#00e5ff",
   },
   {
-    title: "Mock test",
-    sub: "180 Qs · 3h 20m",
-    href: "/dashboard/quiz?mode=mock",
+    title: "Full mock",
+    sub: "180 Qs · 200 min",
+    href: "/dashboard/quiz/new?mode=full_mock",
     icon: Brain,
     color: "#ffc947",
   },
   {
-    title: "Flashcards",
-    sub: "Due today · 24",
-    href: "/dashboard/flashcards",
-    icon: Layers,
-    color: "#00ff88",
+    title: "Revision",
+    sub: "Urgency queue",
+    href: "/dashboard/revision",
+    icon: RotateCcw,
+    color: "#ef4444",
   },
   {
-    title: "Ask AI",
-    sub: "Doubt solver",
-    href: "/dashboard?ai=open",
-    icon: Sparkles,
+    title: "NEET DNA",
+    sub: "Your fingerprint",
+    href: "/dashboard/dna",
+    icon: Dna,
     color: "#7c3aed",
   },
 ]

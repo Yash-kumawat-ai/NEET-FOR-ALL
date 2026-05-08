@@ -10,6 +10,7 @@ import {
   Layers,
   RotateCcw,
   LineChart,
+  Dna,
   Trophy,
   User,
 } from "lucide-react"
@@ -21,8 +22,9 @@ export const navItems = [
   { label: "Timetable", href: "/dashboard/timetable", icon: CalendarDays },
   { label: "Quizzes", href: "/dashboard/quiz", icon: Brain },
   { label: "Flashcards", href: "/dashboard/flashcards", icon: Layers },
-  { label: "Revision Lab", href: "/dashboard/revision-lab", icon: RotateCcw },
+  { label: "Revision", href: "/dashboard/revision", icon: RotateCcw },
   { label: "Analytics", href: "/dashboard/analytics", icon: LineChart },
+  { label: "NEET DNA", href: "/dashboard/dna", icon: Dna },
   { label: "Leaderboard", href: "/dashboard/leaderboard", icon: Trophy },
   { label: "Profile", href: "/dashboard/profile", icon: User },
 ]
