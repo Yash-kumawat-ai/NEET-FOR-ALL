@@ -220,7 +220,7 @@ export default async function TopicPage({
               level.
             </p>
             <Link
-              href={`/dashboard/quiz?topic=${topic.id}`}
+              href={`/dashboard/quiz/new?mode=topic&subject=${subject.slug}&chapter=${chapter.slug}&topic=${topic.slug}`}
               className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-lg py-2 text-xs font-medium text-[#03121a] transition-opacity hover:opacity-90"
               style={{ background: accent.text }}
             >
