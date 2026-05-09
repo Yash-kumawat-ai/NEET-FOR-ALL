@@ -34,7 +34,15 @@ function LoginForm() {
       router.push(next)
       router.refresh()
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Could not sign you in.")
+      const message = err instanceof Error ? err.message : "Could not sign you in."
+      // Provide more helpful error messages for common auth issues
+      if (message.toLowerCase().includes("invalid login credentials")) {
+        setError("Invalid email or password. If you just signed up, please check your email to confirm your account first.")
+      } else if (message.toLowerCase().includes("email not confirmed")) {
+        setError("Please check your email and click the confirmation link before logging in.")
+      } else {
+        setError(message)
+      }
     } finally {
       setIsLoading(false)
     }
