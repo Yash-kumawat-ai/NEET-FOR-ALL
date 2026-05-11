@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { ChevronRight, Clock } from "lucide-react"
-import type { Topic, TopicProgressRow } from "@/lib/syllabus/queries"
+import type { Topic, TopicProgressRow } from "@/lib/syllabus/types"
 import { statusBadge, subjectAccent } from "@/lib/syllabus/ui"
 
 const STUDY_LABEL: Record<string, string> = {

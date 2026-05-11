@@ -4,9 +4,7 @@ import { useMemo, useState } from "react"
 import Link from "next/link"
 import { ChevronDown, ChevronRight, Search } from "lucide-react"
 import { cn } from "@/lib/utils"
-import {
-  type SyllabusTreeSubject,
-} from "@/lib/syllabus/queries"
+import type { SyllabusTreeSubject } from "@/lib/syllabus/types"
 import { subjectAccent } from "@/lib/syllabus/ui"
 
 const STUDY_LABEL: Record<string, string> = {
