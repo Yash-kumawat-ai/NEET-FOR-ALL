@@ -10,6 +10,7 @@ import type {
   ScheduleSummary,
   WeekDay,
   UrgencyTopicSignal,
+  RevisionType,
 } from "./types"
 
 const NEET_2026 = new Date("2026-05-01")
@@ -142,11 +143,11 @@ function generatePriorityReason(topic: UrgencyTopicSignal): string {
     parts.push(`retention ${Math.round(topic.retention)}%`)
   }
 
-  if (topic.recentAccuracy !== undefined && topic.recentAccuracy < 60) {
+  if (topic.recentAccuracy != null && topic.recentAccuracy < 60) {
     parts.push(`accuracy ${Math.round(topic.recentAccuracy)}%`)
   }
 
-  if (topic.daysSinceStudied !== undefined && topic.daysSinceStudied > 7) {
+  if (topic.daysSinceStudied != null && topic.daysSinceStudied > 7) {
     parts.push(`${Math.round(topic.daysSinceStudied)} days since review`)
   }
 
@@ -193,11 +194,16 @@ export async function generateTimetable(
   const intensity = getIntensityLevel(targetDate)
 
   // Fetch intelligence signals
-  const [urgencyQueue, calibrationReport, sessionQualityReport] = await Promise.all([
+  const [urgencyQueueRaw, calibrationReport, sessionQualityReport] = await Promise.all([
     getUrgencyQueue(userId, 300),
     getCalibrationReport(userId),
     getSessionQualityReport(userId),
   ])
+
+  const urgencyQueue: UrgencyTopicSignal[] = urgencyQueueRaw.map((t) => ({
+    ...t,
+    confidenceTrend: null,
+  }))
 
   const calibration = calibrationReport.insufficient_data ? null : {
     overconfidenceRate: calibrationReport.overconfidenceRate ?? 0,
@@ -614,6 +620,9 @@ export async function getScheduleSummary(userId: string, examDate?: string): Pro
     nowBlock,
     daysToExam,
     intensity,
+    burnoutLevel:
+      intensity === "final" ? "high" : intensity === "high" ? "moderate" : "low",
+    avgDailyCompleted: completedMinutesToday,
   }
 }
 
