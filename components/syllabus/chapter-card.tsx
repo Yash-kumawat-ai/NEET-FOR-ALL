@@ -1,7 +1,8 @@
 import Link from "next/link"
 import { ArrowRight, BookOpen } from "lucide-react"
 import { Card } from "@/components/ui/card"
-import { subjectAccent, type Chapter } from "@/lib/syllabus/queries"
+import type { Chapter } from "@/lib/syllabus/queries"
+import { subjectAccent } from "@/lib/syllabus/ui"
 
 export function ChapterCard({
   chapter,

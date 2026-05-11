@@ -78,7 +78,7 @@ export function CreateDeckForm() {
     setSubjectId(sid)
     if (sid) {
       if (subjects.length === 0) {
-        const data = await getSubjects()
+        const data = await loadSubjectsAction()
         setSubjects(data)
       }
       await loadChapters(sid)

@@ -1,7 +1,8 @@
 import Link from "next/link"
 import { Atom, FlaskConical, Dna, ArrowUpRight } from "lucide-react"
 import { Card } from "@/components/ui/card"
-import { subjectAccent, type Subject } from "@/lib/syllabus/queries"
+import type { Subject } from "@/lib/syllabus/queries"
+import { subjectAccent } from "@/lib/syllabus/ui"
 
 const iconMap: Record<
   string,

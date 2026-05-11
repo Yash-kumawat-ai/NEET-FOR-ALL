@@ -5,9 +5,9 @@ import Link from "next/link"
 import { ChevronDown, ChevronRight, Search } from "lucide-react"
 import { cn } from "@/lib/utils"
 import {
-  subjectAccent,
   type SyllabusTreeSubject,
 } from "@/lib/syllabus/queries"
+import { subjectAccent } from "@/lib/syllabus/ui"
 
 const STUDY_LABEL: Record<string, string> = {
   theory: "Theory",

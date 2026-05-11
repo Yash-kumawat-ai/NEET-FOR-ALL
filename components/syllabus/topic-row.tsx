@@ -1,11 +1,7 @@
 import Link from "next/link"
 import { ChevronRight, Clock } from "lucide-react"
-import {
-  statusBadge,
-  subjectAccent,
-  type Topic,
-  type TopicProgressRow,
-} from "@/lib/syllabus/queries"
+import type { Topic, TopicProgressRow } from "@/lib/syllabus/queries"
+import { statusBadge, subjectAccent } from "@/lib/syllabus/ui"
 
 const STUDY_LABEL: Record<string, string> = {
   theory: "Theory",

@@ -10,8 +10,8 @@ import {
   getTopicQuestions,
   getTopicPyqYears,
   isTopicBookmarked,
-  subjectAccent,
 } from "@/lib/syllabus/queries"
+import { subjectAccent } from "@/lib/syllabus/ui"
 import { SyllabusBreadcrumbs } from "@/components/syllabus/breadcrumbs"
 import { ProgressControls } from "@/components/syllabus/progress-controls"
 import { BookmarkButton } from "@/components/syllabus/bookmark-button"

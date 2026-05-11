@@ -5,8 +5,8 @@ import {
   getChaptersForSubject,
   getChapterTopicCounts,
   getProgressForTopics,
-  subjectAccent,
 } from "@/lib/syllabus/queries"
+import { subjectAccent } from "@/lib/syllabus/ui"
 import { ChapterCard } from "@/components/syllabus/chapter-card"
 import { SyllabusBreadcrumbs } from "@/components/syllabus/breadcrumbs"
 

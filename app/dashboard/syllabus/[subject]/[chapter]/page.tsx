@@ -7,8 +7,8 @@ import {
   getChapterBySlug,
   getTopicsForChapter,
   getProgressForTopics,
-  subjectAccent,
 } from "@/lib/syllabus/queries"
+import { subjectAccent } from "@/lib/syllabus/ui"
 import { TopicRow } from "@/components/syllabus/topic-row"
 import { SyllabusBreadcrumbs } from "@/components/syllabus/breadcrumbs"
 
