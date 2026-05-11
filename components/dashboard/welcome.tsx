@@ -1,7 +1,8 @@
-import { xpProgress } from "@/lib/mock/dashboard"
-
 interface WelcomeProps {
   fullName: string
+  xp: number
+  level: number
+  nextLevelXp: number
 }
 
 function greeting() {
@@ -13,11 +14,9 @@ function greeting() {
   return "Late lab session"
 }
 
-export function Welcome({ fullName }: WelcomeProps) {
+export function Welcome({ fullName, xp, level, nextLevelXp }: WelcomeProps) {
   const firstName = fullName.split(" ")[0]
-  const xpPct = Math.round(
-    (xpProgress.currentXp / xpProgress.nextLevelXp) * 100,
-  )
+  const xpPct = Math.round((xp / Math.max(1, nextLevelXp)) * 100)
 
   return (
     <section className="flex flex-col gap-4 px-4 pt-6 sm:px-6 lg:px-8">
@@ -39,13 +38,11 @@ export function Welcome({ fullName }: WelcomeProps) {
         <div className="glass flex w-full max-w-xs flex-col gap-2 rounded-xl px-4 py-3 sm:w-auto">
           <div className="flex items-baseline justify-between gap-3">
             <span className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-              Level {xpProgress.level} · {xpProgress.levelName}
+              Level {level}
             </span>
             <span className="font-mono text-xs text-foreground">
-              {xpProgress.currentXp}
-              <span className="text-muted-foreground">
-                /{xpProgress.nextLevelXp}
-              </span>
+              {xp}
+              <span className="text-muted-foreground">/{nextLevelXp}</span>
             </span>
           </div>
           <div
@@ -54,7 +51,7 @@ export function Welcome({ fullName }: WelcomeProps) {
             aria-valuenow={xpPct}
             aria-valuemin={0}
             aria-valuemax={100}
-            aria-label={`Level ${xpProgress.level} progress`}
+            aria-label={`Level ${level} progress`}
           >
             <div
               className="h-full rounded-full bg-gradient-to-r from-[#00e5ff] to-[#7c3aed]"

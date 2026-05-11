@@ -1,37 +1,72 @@
+import { redirect } from "next/navigation"
 import { Layers } from "lucide-react"
-import { PhasePreview } from "@/components/dashboard/phase-preview"
+import { createClient } from "@/lib/supabase/server"
+import { DeckList } from "@/components/flashcards/deck-list"
+import { Button } from "@/components/ui/button"
+import Link from "next/link"
+import { getUserDecksAction } from "./actions"
 
 export const metadata = {
   title: "Flashcards · NEET Lab",
-  description:
-    "High-yield flashcard decks with spaced repetition coming in Phase 5 of NEET Lab.",
+  description: "High-yield flashcard decks with spaced repetition.",
 }
 
-export default function FlashcardsPage() {
+export default async function FlashcardsPage() {
+  const supabase = await createClient()
+  const { data: { user } } = await supabase.auth.getUser()
+
+  if (!user) redirect("/auth/login")
+
+  const decks = await getUserDecksAction()
+
+  const cardIdsRes = await supabase
+    .from("flashcards")
+    .select("id, deck_id")
+    .in("deck_id", decks.map((d) => d.id))
+
+  const reviewRes = await supabase
+    .from("flashcard_reviews")
+    .select("flashcard_id, next_review_at")
+    .eq("user_id", user.id)
+    .in("flashcard_id", (cardIdsRes.data ?? []).map((c) => c.id))
+    .lte("next_review_at", new Date().toISOString())
+
+  const dueByDeck = new Map<string, number>()
+  for (const r of reviewRes.data ?? []) {
+    const card = (cardIdsRes.data ?? []).find((c) => c.id === r.flashcard_id)
+    if (card) {
+      dueByDeck.set(card.deck_id, (dueByDeck.get(card.deck_id) ?? 0) + 1)
+    }
+  }
+
+  const decksWithDue = decks.map((d) => ({
+    ...d,
+    due_count: dueByDeck.get(d.id) ?? 0,
+  }))
+
   return (
-    <PhasePreview
-      phase="Phase 5 · Flashcard Decks"
-      title="Cloze-style flashcards anchored to NCERT lines"
-      description="Every card is generated from a single NCERT sentence or PYQ, then scheduled by an SM-2 spaced-repetition algorithm tuned for the NEET timeline."
-      icon={Layers}
-      accent="#00ff88"
-      highlights={[
-        {
-          label: "NCERT cloze",
-          detail:
-            "Auto-generated fill-in-the-blank cards from highlighted NCERT lines.",
-        },
-        {
-          label: "SM-2 scheduling",
-          detail:
-            "Cards re-surface based on your recall confidence, not arbitrary timers.",
-        },
-        {
-          label: "Image cards",
-          detail:
-            "Diagram-based cards for anatomy, organic mechanisms, and physics setups.",
-        },
-      ]}
-    />
+    <div className="space-y-6">
+      <div className="flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+            <Layers className="h-5 w-5 text-primary" />
+          </div>
+          <div>
+            <h1 className="text-xl font-bold">Flashcard Decks</h1>
+            <p className="text-sm text-muted-foreground">
+              Spaced repetition for lasting recall
+            </p>
+          </div>
+        </div>
+        <Button asChild>
+          <Link href="/dashboard/flashcards/new">
+            <Layers className="mr-2 h-4 w-4" />
+            New Deck
+          </Link>
+        </Button>
+      </div>
+
+      <DeckList decks={decksWithDue} />
+    </div>
   )
 }

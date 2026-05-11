@@ -15,6 +15,8 @@ export type Chapter = {
   name: string
   class_level: 11 | 12
   neet_weightage: number
+  importance_score: number | null
+  importance_band: string | null
   position: number
   subject_id: string
 }
@@ -27,6 +29,9 @@ export type Topic = {
   estimated_minutes: number | null
   difficulty: number
   neet_weightage: number
+  topic_weightage: number | null
+  pyq_frequency: number | null
+  study_type: string | null
   position: number
   chapter_id: string
 }
@@ -63,7 +68,9 @@ export async function getChaptersForSubject(subjectId: string): Promise<Chapter[
   const supabase = await createClient()
   const { data, error } = await supabase
     .from("chapters")
-    .select("id, slug, name, class_level, neet_weightage, position, subject_id")
+    .select(
+      "id, slug, name, class_level, neet_weightage, importance_score, importance_band, position, subject_id",
+    )
     .eq("subject_id", subjectId)
     .order("position", { ascending: true })
   if (error) throw error
@@ -77,7 +84,9 @@ export async function getChapterBySlug(
   const supabase = await createClient()
   const { data, error } = await supabase
     .from("chapters")
-    .select("id, slug, name, class_level, neet_weightage, position, subject_id")
+    .select(
+      "id, slug, name, class_level, neet_weightage, importance_score, importance_band, position, subject_id",
+    )
     .eq("subject_id", subjectId)
     .eq("slug", chapterSlug)
     .maybeSingle()
@@ -90,7 +99,7 @@ export async function getTopicsForChapter(chapterId: string): Promise<Topic[]> {
   const { data, error } = await supabase
     .from("topics")
     .select(
-      "id, slug, name, summary, estimated_minutes, difficulty, neet_weightage, position, chapter_id",
+      "id, slug, name, summary, estimated_minutes, difficulty, neet_weightage, topic_weightage, pyq_frequency, study_type, position, chapter_id",
     )
     .eq("chapter_id", chapterId)
     .order("position", { ascending: true })
@@ -106,7 +115,7 @@ export async function getTopicBySlug(
   const { data, error } = await supabase
     .from("topics")
     .select(
-      "id, slug, name, summary, estimated_minutes, difficulty, neet_weightage, position, chapter_id",
+      "id, slug, name, summary, estimated_minutes, difficulty, neet_weightage, topic_weightage, pyq_frequency, study_type, position, chapter_id",
     )
     .eq("chapter_id", chapterId)
     .eq("slug", topicSlug)
@@ -199,6 +208,120 @@ export type SearchItem = {
   subjectName: string
   subjectColor: string
   chapterName?: string
+}
+
+export type SyllabusTreeTopic = {
+  id: string
+  slug: string
+  name: string
+  study_type: string | null
+  topic_weightage: number | null
+  pyq_frequency: number | null
+}
+
+export type SyllabusTreeChapter = {
+  id: string
+  slug: string
+  name: string
+  class_level: 11 | 12
+  importance_band: string | null
+  importance_score: number | null
+  topics: SyllabusTreeTopic[]
+}
+
+export type SyllabusTreeSubject = {
+  id: string
+  slug: string
+  name: string
+  color: string
+  chapters: SyllabusTreeChapter[]
+}
+
+export async function getSyllabusTree(): Promise<SyllabusTreeSubject[]> {
+  const supabase = await createClient()
+
+  const { data: subjects, error: subjectsError } = await supabase
+    .from("subjects")
+    .select("id, slug, name, color, position")
+    .order("position")
+  if (subjectsError) throw subjectsError
+
+  const { data: chapters, error: chaptersError } = await supabase
+    .from("chapters")
+    .select(
+      "id, slug, name, class_level, importance_band, importance_score, subject_id, position",
+    )
+    .order("position")
+  if (chaptersError) throw chaptersError
+
+  const { data: topics, error: topicsError } = await supabase
+    .from("topics")
+    .select(
+      "id, slug, name, study_type, topic_weightage, pyq_frequency, chapter_id, position",
+    )
+    .order("position")
+  if (topicsError) throw topicsError
+
+  const subjectsList = (subjects ?? []) as Subject[]
+  const chaptersList = (chapters ?? []) as Array<{
+    id: string
+    slug: string
+    name: string
+    class_level: 11 | 12
+    importance_band: string | null
+    importance_score: number | null
+    subject_id: string
+  }>
+  const topicsList = (topics ?? []) as Array<{
+    id: string
+    slug: string
+    name: string
+    study_type: string | null
+    topic_weightage: number | null
+    pyq_frequency: number | null
+    chapter_id: string
+  }>
+
+  const chaptersBySubject = new Map<string, SyllabusTreeChapter[]>()
+  for (const c of chaptersList) {
+    const entry = chaptersBySubject.get(c.subject_id) ?? []
+    entry.push({
+      id: c.id,
+      slug: c.slug,
+      name: c.name,
+      class_level: c.class_level,
+      importance_band: c.importance_band ?? null,
+      importance_score: c.importance_score ?? null,
+      topics: [],
+    })
+    chaptersBySubject.set(c.subject_id, entry)
+  }
+
+  const chapterIndex = new Map<string, SyllabusTreeChapter>()
+  for (const list of chaptersBySubject.values()) {
+    for (const ch of list) chapterIndex.set(ch.id, ch)
+  }
+
+  for (const t of topicsList) {
+    const chapter = chapterIndex.get(t.chapter_id)
+    if (!chapter) continue
+    chapter.topics.push({
+      id: t.id,
+      slug: t.slug,
+      name: t.name,
+      study_type: t.study_type ?? null,
+      topic_weightage: t.topic_weightage ?? null,
+      pyq_frequency: t.pyq_frequency ?? null,
+    })
+  }
+
+  return subjectsList.map((s) => ({
+    id: s.id,
+    slug: s.slug,
+    name: s.name,
+    color: s.color,
+    chapters: chaptersBySubject.get(s.id) ?? [],
+  }))
 }
 
 export async function getSyllabusSearchIndex(): Promise<SearchItem[]> {

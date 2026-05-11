@@ -1,4 +1,5 @@
 import { createClient } from "@/lib/supabase/server"
+import { backfillSnapshot } from "./snapshots"
 import type { CalibrationReport, ConfidenceCell, Confidence } from "./types"
 
 const CONF_LEVELS: Confidence[] = ["low", "medium", "high"]
@@ -7,6 +8,12 @@ const CONF_TARGET = { low: 0.25, medium: 0.6, high: 0.9 } as const
 const MIN_ATTEMPTS = 20
 
 export async function getCalibrationReport(userId: string): Promise<CalibrationReport> {
+  return backfillSnapshot(userId, "calibration", async () => {
+    return computeCalibration(userId)
+  })
+}
+
+async function computeCalibration(userId: string): Promise<CalibrationReport> {
   const supabase = await createClient()
   const { data, error } = await supabase
     .from("question_attempts")

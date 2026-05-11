@@ -1,4 +1,5 @@
 import { createClient } from "@/lib/supabase/server"
+import { backfillSnapshot } from "./snapshots"
 import type { SessionQualityReport } from "./types"
 
 const MIN_SESSIONS = 3
@@ -7,6 +8,12 @@ const DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
 export async function getSessionQualityReport(
   userId: string,
 ): Promise<SessionQualityReport> {
+  return backfillSnapshot(userId, "session_quality", async () => {
+    return computeSessionQuality(userId)
+  })
+}
+
+async function computeSessionQuality(userId: string): Promise<SessionQualityReport> {
   const supabase = await createClient()
   const { data: sessions } = await supabase
     .from("quiz_sessions")

@@ -69,6 +69,34 @@ export default async function ChapterPage({
     (t) => progressMap.get(t.id)?.status === "mastered",
   ).length
 
+  const avgWeightage =
+    topics.length > 0
+      ? topics.reduce((s, t) => s + Number(t.topic_weightage ?? 0), 0) /
+        topics.length
+      : 0
+  const avgPyq =
+    topics.length > 0
+      ? Math.round(
+          topics.reduce((s, t) => s + Number(t.pyq_frequency ?? 0), 0) /
+            topics.length,
+        )
+      : 0
+
+  const studyTypeCounts = new Map<string, number>()
+  for (const t of topics) {
+    if (!t.study_type) continue
+    studyTypeCounts.set(t.study_type, (studyTypeCounts.get(t.study_type) ?? 0) + 1)
+  }
+  const dominantStudyType = [...studyTypeCounts.entries()].sort(
+    (a, b) => b[1] - a[1],
+  )[0]?.[0]
+  const studyLabel = dominantStudyType
+    ? studyTypeLabel(dominantStudyType)
+    : "Mixed"
+  const importance = chapter.importance_band
+    ? importanceBadge(chapter.importance_band)
+    : null
+
   return (
     <div className="space-y-8">
       <div className="space-y-3">
@@ -138,17 +166,45 @@ export default async function ChapterPage({
       {topics.length === 0 ? (
         <EmptyTopics accentColor={accent.text} />
       ) : (
-        <div className="space-y-2.5">
-          {topics.map((topic) => (
-            <TopicRow
-              key={topic.id}
-              topic={topic}
-              href={`/dashboard/syllabus/${subject.slug}/${chapter.slug}/${topic.slug}`}
-              progress={progressMap.get(topic.id)}
-              subjectColor={subject.color}
+        <>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <InfoCard label="Importance" value={importance?.label ?? "Standard"} />
+            <InfoCard
+              label="Importance score"
+              value={
+                chapter.importance_score !== null
+                  ? `${chapter.importance_score.toFixed(1)}/10`
+                  : "—"
+              }
             />
-          ))}
-        </div>
+            <InfoCard
+              label="Avg topic weight"
+              value={`${avgWeightage.toFixed(1)}%`}
+            />
+            <InfoCard label="Avg PYQ count" value={`${avgPyq}`} />
+          </div>
+
+          <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[var(--border)] px-4 py-3 text-xs text-muted-foreground">
+            <span>
+              Dominant study mode: {studyLabel}
+            </span>
+            <span className="font-mono">
+              {masteredCount}/{topics.length} mastered
+            </span>
+          </div>
+
+          <div className="space-y-2.5">
+            {topics.map((topic) => (
+              <TopicRow
+                key={topic.id}
+                topic={topic}
+                href={`/dashboard/syllabus/${subject.slug}/${chapter.slug}/${topic.slug}`}
+                progress={progressMap.get(topic.id)}
+                subjectColor={subject.color}
+              />
+            ))}
+          </div>
+        </>
       )}
     </div>
   )
@@ -175,4 +231,29 @@ function EmptyTopics({ accentColor }: { accentColor: string }) {
       </div>
     </div>
   )
+}
+
+function InfoCard({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="glass rounded-2xl border border-[var(--border)] px-4 py-4">
+      <div className="text-xs text-muted-foreground">{label}</div>
+      <div className="mt-1 font-mono text-lg text-foreground">{value}</div>
+    </div>
+  )
+}
+
+function importanceBadge(band: string) {
+  const key = band.toLowerCase()
+  if (key === "critical" || key === "high") return { label: "High" }
+  if (key === "medium") return { label: "Medium" }
+  if (key === "low") return { label: "Low" }
+  return { label: band }
+}
+
+function studyTypeLabel(value: string) {
+  const key = value.toLowerCase()
+  if (key === "theory") return "Theory"
+  if (key === "numericals") return "Numericals"
+  if (key === "practical") return "Practical"
+  return "Mixed"
 }

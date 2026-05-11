@@ -3,11 +3,15 @@ import {
   getSubjects,
   getChaptersForSubject,
   getProgressForTopics,
+  getSyllabusTree,
   getSyllabusSearchIndex,
 } from "@/lib/syllabus/queries"
+import { getMasteryHeatmap } from "@/lib/intelligence/analytics-queries"
 import { SubjectCard } from "@/components/syllabus/subject-card"
 import { SyllabusBreadcrumbs } from "@/components/syllabus/breadcrumbs"
 import { SyllabusSearch } from "@/components/syllabus/syllabus-search"
+import { SyllabusExplorer } from "@/components/syllabus/syllabus-explorer"
+import { MasteryHeatmap } from "@/components/analytics/mastery-heatmap"
 
 export const metadata = {
   title: "Syllabus — NEET-LAB",
@@ -22,6 +26,8 @@ export default async function SyllabusIndexPage() {
 
   const subjects = await getSubjects()
   const searchItems = await getSyllabusSearchIndex()
+  const tree = await getSyllabusTree()
+  const masteryCells = user ? await getMasteryHeatmap(user.id) : []
 
   // Compute per-subject stats: chapter count, topic count, total weightage, mastery
   const subjectStats = await Promise.all(
@@ -108,6 +114,36 @@ export default async function SyllabusIndexPage() {
           />
         ))}
       </div>
+
+      <section className="space-y-4">
+        <div className="flex items-baseline justify-between">
+          <h2 className="font-display text-lg font-semibold tracking-tight">
+            Syllabus explorer
+          </h2>
+          <span className="text-xs text-muted-foreground">
+            Drill from subject to topic in one view
+          </span>
+        </div>
+        <SyllabusExplorer data={tree} />
+      </section>
+
+      <section className="space-y-4">
+        <div className="flex items-baseline justify-between">
+          <h2 className="font-display text-lg font-semibold tracking-tight">
+            Mastery heatmap
+          </h2>
+          <span className="text-xs text-muted-foreground">
+            Chapter mastery across all subjects
+          </span>
+        </div>
+        {masteryCells.length === 0 ? (
+          <div className="rounded-2xl border border-[var(--border)] bg-[rgba(255,255,255,0.02)] p-8 text-center text-sm text-muted-foreground">
+            Start studying to unlock your mastery heatmap.
+          </div>
+        ) : (
+          <MasteryHeatmap cells={masteryCells} />
+        )}
+      </section>
     </div>
   )
 }

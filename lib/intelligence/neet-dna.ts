@@ -1,4 +1,5 @@
 import { createClient } from "@/lib/supabase/server"
+import { backfillSnapshot } from "./snapshots"
 import type {
   MistakeFingerprint,
   MistakeType,
@@ -57,6 +58,12 @@ function profileLabel(opts: {
 }
 
 export async function getNeetDna(userId: string): Promise<NeetDna> {
+  return backfillSnapshot(userId, "neet_dna", async () => {
+    return computeNeetDna(userId)
+  })
+}
+
+async function computeNeetDna(userId: string): Promise<NeetDna> {
   const supabase = await createClient()
 
   const { data: attempts } = await supabase

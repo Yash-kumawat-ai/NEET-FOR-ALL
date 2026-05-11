@@ -3,7 +3,6 @@ import { createClient } from "@/lib/supabase/server"
 import { Logo } from "@/components/brand/logo"
 import { SidebarNav } from "@/components/dashboard/sidebar-nav"
 import { Topbar } from "@/components/dashboard/topbar"
-import { xpProgress } from "@/lib/mock/dashboard"
 
 export default async function DashboardLayout({
   children,
@@ -36,10 +35,9 @@ export default async function DashboardLayout({
     fullName,
     email: user.email ?? "",
     avatarUrl: profile?.avatar_url ?? null,
-    // Fallback to mock progression while gamification tables are stubbed
-    streak: profile?.streak_count ?? 12,
-    xp: profile?.xp ?? xpProgress.currentXp,
-    level: profile?.level ?? xpProgress.level,
+    streak: profile?.streak_count ?? 0,
+    xp: profile?.xp ?? 0,
+    level: profile?.level ?? 1,
   }
 
   return (

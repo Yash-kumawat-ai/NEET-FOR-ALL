@@ -139,6 +139,22 @@ export default async function TopicPage({
                 value={`${topic.neet_weightage.toFixed(1)}%`}
                 color={accent.text}
               />
+              {typeof topic.topic_weightage === "number" && (
+                <Meta
+                  icon={<Target className="h-3.5 w-3.5" />}
+                  label="Topic weight"
+                  value={`${topic.topic_weightage.toFixed(1)}%`}
+                  color={accent.text}
+                />
+              )}
+              {topic.study_type && (
+                <Meta
+                  icon={<Layers className="h-3.5 w-3.5" />}
+                  label="Study type"
+                  value={studyTypeLabel(topic.study_type)}
+                  color={accent.text}
+                />
+              )}
               <Meta
                 icon={<Flame className="h-3.5 w-3.5" />}
                 label="Difficulty"
@@ -151,6 +167,14 @@ export default async function TopicPage({
                 value={`${topic.estimated_minutes ?? 30} min`}
                 color={accent.text}
               />
+              {typeof topic.pyq_frequency === "number" && (
+                <Meta
+                  icon={<Layers className="h-3.5 w-3.5" />}
+                  label="PYQ count"
+                  value={`${topic.pyq_frequency}`}
+                  color={accent.text}
+                />
+              )}
               {pyqYears.length > 0 && (
                 <Meta
                   icon={<Layers className="h-3.5 w-3.5" />}
@@ -257,6 +281,14 @@ function Meta({
       </span>
     </div>
   )
+}
+
+function studyTypeLabel(value: string) {
+  const key = value.toLowerCase()
+  if (key === "theory") return "Theory"
+  if (key === "numericals") return "Numericals"
+  if (key === "practical") return "Practical"
+  return "Mixed"
 }
 
 function QuestionCard({

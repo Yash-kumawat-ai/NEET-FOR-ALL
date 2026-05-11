@@ -1,0 +1,3288 @@
+
+{
+  "subjects": [
+    {
+      "id": "sub-phy",
+      "name": "Physics",
+      "slug": "physics",
+      "color": "#3B82F6",
+      "icon": "atom",
+      "total_weightage": 25,
+      "units": [
+        {
+          "id": "phy-u1",
+          "name": "Physics and Measurement",
+          "slug": "physics-and-measurement",
+          "chapters": [
+            {
+              "id": "phy-u1-ch1",
+              "name": "Units and Measurements",
+              "slug": "units-and-measurements",
+              "class_level": 11,
+              "chapter_weightage": 7,
+              "estimated_questions": 3,
+              "priority_score": 75,
+              "difficulty": 2,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 2"],
+              "topics": [
+                {
+                  "id": "phy-u1-ch1-t1",
+                  "name": "Units and Measurement Systems",
+                  "slug": "units-and-measurement-systems",
+                  "topic_weightage": 3,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 60,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "phy-u1-ch1-t1-st1",
+                      "name": "System of Units and SI Units",
+                      "slug": "system-of-units-and-si-units",
+                      "concepts": [
+                        {
+                          "id": "phy-u1-ch1-t1-st1-c1",
+                          "name": "Fundamental and Derived Units",
+                          "formula": "",
+                          "short_description": "Base quantities vs derived quantities and their SI units."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "phy-u1-ch1-t1-st2",
+                      "name": "Errors in Measurements",
+                      "slug": "errors-in-measurements",
+                      "concepts": [
+                        {
+                          "id": "phy-u1-ch1-t1-st2-c1",
+                          "name": "Least Count and Significant Figures",
+                          "formula": "",
+                          "short_description": "Precision of instruments and rules for determining significant figures."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u1-ch1-t2",
+                  "name": "Dimensional Analysis",
+                  "slug": "dimensional-analysis",
+                  "topic_weightage": 4,
+                  "difficulty": 3,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u1-ch1-t2-st1",
+                      "name": "Dimensions of Physical Quantities",
+                      "slug": "dimensions-of-physical-quantities",
+                      "concepts": [
+                        {
+                          "id": "phy-u1-ch1-t2-st1-c1",
+                          "name": "Dimensional Formulae and Applications",
+                          "formula": "",
+                          "short_description": "Checking dimensional consistency and deriving relationships."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u2",
+          "name": "Kinematics",
+          "slug": "kinematics",
+          "chapters": [
+            {
+              "id": "phy-u2-ch1",
+              "name": "Motion in Straight Line",
+              "slug": "motion-in-straight-line",
+              "class_level": 11,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 60,
+              "difficulty": 3,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 11 Chapter 3"],
+              "topics": [
+                {
+                  "id": "phy-u2-ch1-t1",
+                  "name": "Rectilinear Motion",
+                  "slug": "rectilinear-motion",
+                  "topic_weightage": 2,
+                  "difficulty": 2,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "phy-u2-ch1-t1-st1",
+                      "name": "Frame of Reference and Velocity",
+                      "slug": "frame-of-reference-and-velocity",
+                      "concepts": [
+                        {
+                          "id": "phy-u2-ch1-t1-st1-c1",
+                          "name": "Average and Instantaneous Velocity",
+                          "formula": "v = dx/dt",
+                          "short_description": "Rate of change of displacement."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "phy-u2-ch1-t1-st2",
+                      "name": "Uniformly Accelerated Motion",
+                      "slug": "uniformly-accelerated-motion",
+                      "concepts": [
+                        {
+                          "id": "phy-u2-ch1-t1-st2-c1",
+                          "name": "Kinematic Equations",
+                          "formula": "v = u + at, s = ut + 0.5at^2",
+                          "short_description": "Equations of motion for constant acceleration."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u2-ch2",
+              "name": "Motion in Plane",
+              "slug": "motion-in-plane",
+              "class_level": 11,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 3,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 11 Chapter 4"],
+              "topics": [
+                {
+                  "id": "phy-u2-ch2-t1",
+                  "name": "Vectors",
+                  "slug": "vectors",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "phy-u2-ch2-t1-st1",
+                      "name": "Vector Operations",
+                      "slug": "vector-operations",
+                      "concepts": [
+                        {
+                          "id": "phy-u2-ch2-t1-st1-c1",
+                          "name": "Scalar and Vector Products",
+                          "formula": "A.B = ABcosθ, |AxB| = ABsinθ",
+                          "short_description": "Dot product and cross product of vectors."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u2-ch2-t2",
+                  "name": "Projectile and Circular Motion",
+                  "slug": "projectile-and-circular-motion",
+                  "topic_weightage": 2,
+                  "difficulty": 4,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u2-ch2-t2-st1",
+                      "name": "Projectile Motion",
+                      "slug": "projectile-motion",
+                      "concepts": [
+                        {
+                          "id": "phy-u2-ch2-t2-st1-c1",
+                          "name": "Equations of Projectile",
+                          "formula": "R = u^2sin2θ/g, T = 2usinθ/g",
+                          "short_description": "Trajectory, range, and time of flight of a projectile."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "phy-u2-ch2-t2-st2",
+                      "name": "Uniform Circular Motion",
+                      "slug": "uniform-circular-motion",
+                      "concepts": [
+                        {
+                          "id": "phy-u2-ch2-t2-st2-c1",
+                          "name": "Centripetal Acceleration",
+                          "formula": "a = v^2/r",
+                          "short_description": "Acceleration directed towards the center of a circular path."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u3",
+          "name": "Laws of Motion",
+          "slug": "laws-of-motion",
+          "chapters": [
+            {
+              "id": "phy-u3-ch1",
+              "name": "Laws of Motion",
+              "slug": "laws-of-motion",
+              "class_level": 11,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 3,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 5"],
+              "topics": [
+                {
+                  "id": "phy-u3-ch1-t1",
+                  "name": "Newton's Laws of Motion",
+                  "slug": "newtons-laws-of-motion",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u3-ch1-t1-st1",
+                      "name": "Force and Momentum",
+                      "slug": "force-and-momentum",
+                      "concepts": [
+                        {
+                          "id": "phy-u3-ch1-t1-st1-c1",
+                          "name": "Newton's Second Law",
+                          "formula": "F = ma = dp/dt",
+                          "short_description": "Rate of change of momentum is proportional to force."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u3-ch1-t2",
+                  "name": "Friction and Dynamics of Circular Motion",
+                  "slug": "friction-and-dynamics-of-circular-motion",
+                  "topic_weightage": 2,
+                  "difficulty": 4,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "phy-u3-ch1-t2-st1",
+                      "name": "Static and Kinetic Friction",
+                      "slug": "static-and-kinetic-friction",
+                      "concepts": [
+                        {
+                          "id": "phy-u3-ch1-t2-st1-c1",
+                          "name": "Laws of Friction",
+                          "formula": "f_s ≤ μ_s N, f_k = μ_k N",
+                          "short_description": "Limiting friction and kinetic friction formulas."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u4",
+          "name": "Work, Energy, and Power",
+          "slug": "work-energy-and-power",
+          "chapters": [
+            {
+              "id": "phy-u4-ch1",
+              "name": "Work, Energy and Power",
+              "slug": "work-energy-and-power",
+              "class_level": 11,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 45,
+              "difficulty": 3,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 11 Chapter 6"],
+              "topics": [
+                {
+                  "id": "phy-u4-ch1-t1",
+                  "name": "Work and Energy",
+                  "slug": "work-and-energy",
+                  "topic_weightage": 1,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "phy-u4-ch1-t1-st1",
+                      "name": "Work-Energy Theorem",
+                      "slug": "work-energy-theorem",
+                      "concepts": [
+                        {
+                          "id": "phy-u4-ch1-t1-st1-c1",
+                          "name": "Kinetic and Potential Energy",
+                          "formula": "KE = 0.5mv^2, PE = mgh",
+                          "short_description": "Energy of motion and energy of position."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u4-ch1-t2",
+                  "name": "Collisions",
+                  "slug": "collisions",
+                  "topic_weightage": 1,
+                  "difficulty": 4,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "phy-u4-ch1-t2-st1",
+                      "name": "Elastic and Inelastic Collisions",
+                      "slug": "elastic-and-inelastic-collisions",
+                      "concepts": [
+                        {
+                          "id": "phy-u4-ch1-t2-st1-c1",
+                          "name": "Conservation of Momentum in Collisions",
+                          "formula": "m1u1 + m2u2 = m1v1 + m2v2",
+                          "short_description": "Application of momentum conservation."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u5",
+          "name": "Rotational Motion",
+          "slug": "rotational-motion",
+          "chapters": [
+            {
+              "id": "phy-u5-ch1",
+              "name": "System of Particles and Rotational Motion",
+              "slug": "system-of-particles-and-rotational-motion",
+              "class_level": 11,
+              "chapter_weightage": 6,
+              "estimated_questions": 3,
+              "priority_score": 80,
+              "difficulty": 5,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 11 Chapter 7"],
+              "topics": [
+                {
+                  "id": "phy-u5-ch1-t1",
+                  "name": "Centre of Mass and Rotational Dynamics",
+                  "slug": "centre-of-mass-and-rotational-dynamics",
+                  "topic_weightage": 3,
+                  "difficulty": 5,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 150,
+                  "pyq_frequency": 9,
+                  "subtopics": [
+                    {
+                      "id": "phy-u5-ch1-t1-st1",
+                      "name": "Torque and Angular Momentum",
+                      "slug": "torque-and-angular-momentum",
+                      "concepts": [
+                        {
+                          "id": "phy-u5-ch1-t1-st1-c1",
+                          "name": "Torque and Moment of Inertia",
+                          "formula": "τ = Iα, L = Iω",
+                          "short_description": "Rotational analogues of force and momentum."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "phy-u5-ch1-t1-st2",
+                      "name": "Moment of Inertia",
+                      "slug": "moment-of-inertia",
+                      "concepts": [
+                        {
+                          "id": "phy-u5-ch1-t1-st2-c1",
+                          "name": "Parallel and Perpendicular Axes Theorems",
+                          "formula": "I_z = I_x + I_y, I = I_cm + Md^2",
+                          "short_description": "Theorems to calculate MOI for different axes."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u6",
+          "name": "Gravitation",
+          "slug": "gravitation",
+          "chapters": [
+            {
+              "id": "phy-u6-ch1",
+              "name": "Gravitation",
+              "slug": "gravitation",
+              "class_level": 11,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 60,
+              "difficulty": 3,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 11 Chapter 8"],
+              "topics": [
+                {
+                  "id": "phy-u6-ch1-t1",
+                  "name": "Kepler's Laws and Universal Gravitation",
+                  "slug": "keplers-laws-and-universal-gravitation",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "phy-u6-ch1-t1-st1",
+                      "name": "Newton's Law of Gravitation",
+                      "slug": "newtons-law-of-gravitation",
+                      "concepts": [
+                        {
+                          "id": "phy-u6-ch1-t1-st1-c1",
+                          "name": "Gravitational Force",
+                          "formula": "F = GMm/r^2",
+                          "short_description": "Attractive force between two masses."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u6-ch1-t2",
+                  "name": "Satellites and Escape Velocity",
+                  "slug": "satellites-and-escape-velocity",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "formula-intensive",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "phy-u6-ch1-t2-st1",
+                      "name": "Orbital Mechanics",
+                      "slug": "orbital-mechanics",
+                      "concepts": [
+                        {
+                          "id": "phy-u6-ch1-t2-st1-c1",
+                          "name": "Escape and Orbital Velocity",
+                          "formula": "v_e = √(2gR), v_o = √(gR)",
+                          "short_description": "Minimum velocities to escape or orbit a planet."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u7",
+          "name": "Properties of Solids and Liquids",
+          "slug": "properties-of-solids-and-liquids",
+          "chapters": [
+            {
+              "id": "phy-u7-ch1",
+              "name": "Mechanical Properties of Solids",
+              "slug": "mechanical-properties-of-solids",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 30,
+              "difficulty": 2,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 9"],
+              "topics": [
+                {
+                  "id": "phy-u7-ch1-t1",
+                  "name": "Elasticity",
+                  "slug": "elasticity",
+                  "topic_weightage": 1,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 60,
+                  "pyq_frequency": 3,
+                  "subtopics": [
+                    {
+                      "id": "phy-u7-ch1-t1-st1",
+                      "name": "Stress and Strain",
+                      "slug": "stress-and-strain",
+                      "concepts": [
+                        {
+                          "id": "phy-u7-ch1-t1-st1-c1",
+                          "name": "Hooke's Law and Moduli of Elasticity",
+                          "formula": "Y = Stress/Strain",
+                          "short_description": "Young's, Bulk, and Rigidity moduli."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u7-ch2",
+              "name": "Mechanical Properties of Fluids",
+              "slug": "mechanical-properties-of-fluids",
+              "class_level": 11,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 45,
+              "difficulty": 3,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 11 Chapter 10"],
+              "topics": [
+                {
+                  "id": "phy-u7-ch2-t1",
+                  "name": "Fluid Statics and Dynamics",
+                  "slug": "fluid-statics-and-dynamics",
+                  "topic_weightage": 1,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "phy-u7-ch2-t1-st1",
+                      "name": "Bernoulli's Principle and Viscosity",
+                      "slug": "bernoullis-principle-and-viscosity",
+                      "concepts": [
+                        {
+                          "id": "phy-u7-ch2-t1-st1-c1",
+                          "name": "Stokes' Law and Terminal Velocity",
+                          "formula": "F = 6πηrv, v_t = 2r^2(ρ-σ)g/9η",
+                          "short_description": "Viscous drag and terminal velocity."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u7-ch2-t2",
+                  "name": "Surface Tension",
+                  "slug": "surface-tension",
+                  "topic_weightage": 1,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 4,
+                  "subtopics": [
+                    {
+                      "id": "phy-u7-ch2-t2-st1",
+                      "name": "Capillarity and Excess Pressure",
+                      "slug": "capillarity-and-excess-pressure",
+                      "concepts": [
+                        {
+                          "id": "phy-u7-ch2-t2-st1-c1",
+                          "name": "Capillary Rise",
+                          "formula": "h = 2Scosθ/rρg",
+                          "short_description": "Rise or fall of liquid in a narrow tube."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u7-ch3",
+              "name": "Thermal Properties of Matter",
+              "slug": "thermal-properties-of-matter",
+              "class_level": 11,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 40,
+              "difficulty": 2,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 11"],
+              "topics": [
+                {
+                  "id": "phy-u7-ch3-t1",
+                  "name": "Heat Transfer",
+                  "slug": "heat-transfer",
+                  "topic_weightage": 1,
+                  "difficulty": 2,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 4,
+                  "subtopics": [
+                    {
+                      "id": "phy-u7-ch3-t1-st1",
+                      "name": "Conduction, Convection, Radiation",
+                      "slug": "conduction-convection-radiation",
+                      "concepts": [
+                        {
+                          "id": "phy-u7-ch3-t1-st1-c1",
+                          "name": "Newton's Law of Cooling and Stefan-Boltzmann Law",
+                          "formula": "dQ/dt = σAT^4",
+                          "short_description": "Rates of heat transfer by radiation."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u8",
+          "name": "Thermodynamics",
+          "slug": "thermodynamics",
+          "chapters": [
+            {
+              "id": "phy-u8-ch1",
+              "name": "Thermodynamics",
+              "slug": "thermodynamics",
+              "class_level": 11,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 4,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 12"],
+              "topics": [
+                {
+                  "id": "phy-u8-ch1-t1",
+                  "name": "Laws of Thermodynamics",
+                  "slug": "laws-of-thermodynamics",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u8-ch1-t1-st1",
+                      "name": "First Law and Thermodynamic Processes",
+                      "slug": "first-law-and-thermodynamic-processes",
+                      "concepts": [
+                        {
+                          "id": "phy-u8-ch1-t1-st1-c1",
+                          "name": "Isothermal and Adiabatic Processes",
+                          "formula": "PV^γ = constant",
+                          "short_description": "Processes with constant temperature and no heat exchange."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u9",
+          "name": "Kinetic Theory of Gases",
+          "slug": "kinetic-theory-of-gases",
+          "chapters": [
+            {
+              "id": "phy-u9-ch1",
+              "name": "Kinetic Theory",
+              "slug": "kinetic-theory",
+              "class_level": 11,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 40,
+              "difficulty": 3,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 13"],
+              "topics": [
+                {
+                  "id": "phy-u9-ch1-t1",
+                  "name": "Gas Laws and Kinetic Theory",
+                  "slug": "gas-laws-and-kinetic-theory",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "phy-u9-ch1-t1-st1",
+                      "name": "Degrees of Freedom and Equipartition of Energy",
+                      "slug": "degrees-of-freedom-and-equipartition-of-energy",
+                      "concepts": [
+                        {
+                          "id": "phy-u9-ch1-t1-st1-c1",
+                          "name": "RMS Speed and Mean Free Path",
+                          "formula": "v_rms = √(3RT/M)",
+                          "short_description": "Speed of gas molecules and average distance between collisions."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u10",
+          "name": "Oscillations and Waves",
+          "slug": "oscillations-and-waves",
+          "chapters": [
+            {
+              "id": "phy-u10-ch1",
+              "name": "Oscillations",
+              "slug": "oscillations",
+              "class_level": 11,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 11 Chapter 14"],
+              "topics": [
+                {
+                  "id": "phy-u10-ch1-t1",
+                  "name": "Simple Harmonic Motion",
+                  "slug": "simple-harmonic-motion",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "formula-intensive",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u10-ch1-t1-st1",
+                      "name": "Energy in SHM and Spring Mass System",
+                      "slug": "energy-in-shm-and-spring-mass-system",
+                      "concepts": [
+                        {
+                          "id": "phy-u10-ch1-t1-st1-c1",
+                          "name": "Time Period of SHM",
+                          "formula": "T = 2π√(m/k), T = 2π√(l/g)",
+                          "short_description": "Formulas for spring and pendulum systems."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u10-ch2",
+              "name": "Waves",
+              "slug": "waves",
+              "class_level": 11,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 45,
+              "difficulty": 3,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 15"],
+              "topics": [
+                {
+                  "id": "phy-u10-ch2-t1",
+                  "name": "Wave Motion and Sound",
+                  "slug": "wave-motion-and-sound",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "phy-u10-ch2-t1-st1",
+                      "name": "Standing Waves and Beats",
+                      "slug": "standing-waves-and-beats",
+                      "concepts": [
+                        {
+                          "id": "phy-u10-ch2-t1-st1-c1",
+                          "name": "Organ Pipes and Beat Frequency",
+                          "formula": "ν_beat = |ν1 - ν2|",
+                          "short_description": "Resonance in pipes and interference of sound."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u11",
+          "name": "Electrostatics",
+          "slug": "electrostatics",
+          "chapters": [
+            {
+              "id": "phy-u11-ch1",
+              "name": "Electric Charges and Fields",
+              "slug": "electric-charges-and-fields",
+              "class_level": 12,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 45,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 12 Chapter 1"],
+              "topics": [
+                {
+                  "id": "phy-u11-ch1-t1",
+                  "name": "Electric Charges and Coulomb's Law",
+                  "slug": "electric-charges-and-coulombs-law",
+                  "topic_weightage": 1,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "phy-u11-ch1-t1-st1",
+                      "name": "Gauss's Law",
+                      "slug": "gausss-law",
+                      "concepts": [
+                        {
+                          "id": "phy-u11-ch1-t1-st1-c1",
+                          "name": "Electric Flux and Field Applications",
+                          "formula": "Φ = q/ε₀",
+                          "short_description": "Application to infinite wire, plane sheet, and shell."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u11-ch2",
+              "name": "Electrostatic Potential and Capacitance",
+              "slug": "electrostatic-potential-and-capacitance",
+              "class_level": 12,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 4,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 12 Chapter 2"],
+              "topics": [
+                {
+                  "id": "phy-u11-ch2-t1",
+                  "name": "Capacitors and Dielectrics",
+                  "slug": "capacitors-and-dielectrics",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 110,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u11-ch2-t1-st1",
+                      "name": "Capacitance and Energy",
+                      "slug": "capacitance-and-energy",
+                      "concepts": [
+                        {
+                          "id": "phy-u11-ch2-t1-st1-c1",
+                          "name": "Series/Parallel and Energy Stored",
+                          "formula": "U = 0.5CV^2",
+                          "short_description": "Combinations of capacitors and energy calculation."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u12",
+          "name": "Current Electricity",
+          "slug": "current-electricity",
+          "chapters": [
+            {
+              "id": "phy-u12-ch1",
+              "name": "Current Electricity",
+              "slug": "current-electricity",
+              "class_level": 12,
+              "chapter_weightage": 7,
+              "estimated_questions": 3,
+              "priority_score": 92,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 12 Chapter 3"],
+              "topics": [
+                {
+                  "id": "phy-u12-ch1-t1",
+                  "name": "Electric Current and Resistance",
+                  "slug": "electric-current-and-resistance",
+                  "topic_weightage": 3,
+                  "difficulty": 3,
+                  "study_type": "formula-intensive",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 9,
+                  "subtopics": [
+                    {
+                      "id": "phy-u12-ch1-t1-st1",
+                      "name": "Ohm's Law and Drift Velocity",
+                      "slug": "ohms-law-and-drift-velocity",
+                      "concepts": [
+                        {
+                          "id": "phy-u12-ch1-t1-st1-c1",
+                          "name": "Resistance and Resistivity",
+                          "formula": "v_d = I/neA",
+                          "short_description": "Microscopic origin of current and resistance."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u12-ch1-t2",
+                  "name": "Circuit Analysis",
+                  "slug": "circuit-analysis",
+                  "topic_weightage": 4,
+                  "difficulty": 5,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 150,
+                  "pyq_frequency": 10,
+                  "subtopics": [
+                    {
+                      "id": "phy-u12-ch1-t2-st1",
+                      "name": "Kirchhoff's Laws and Wheatstone Bridge",
+                      "slug": "kirchhoffs-laws-and-wheatstone-bridge",
+                      "concepts": [
+                        {
+                          "id": "phy-u12-ch1-t2-st1-c1",
+                          "name": "Metre Bridge and Potentiometer",
+                          "formula": "",
+                          "short_description": "Applications of Wheatstone bridge principle."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u13",
+          "name": "Magnetic Effects of Current and Magnetism",
+          "slug": "magnetic-effects-of-current-and-magnetism",
+          "chapters": [
+            {
+              "id": "phy-u13-ch1",
+              "name": "Moving Charges and Magnetism",
+              "slug": "moving-charges-and-magnetism",
+              "class_level": 12,
+              "chapter_weightage": 7,
+              "estimated_questions": 3,
+              "priority_score": 88,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 12 Chapter 4"],
+              "topics": [
+                {
+                  "id": "phy-u13-ch1-t1",
+                  "name": "Magnetic Force and Fields",
+                  "slug": "magnetic-force-and-fields",
+                  "topic_weightage": 4,
+                  "difficulty": 4,
+                  "study_type": "formula-intensive",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 9,
+                  "subtopics": [
+                    {
+                      "id": "phy-u13-ch1-t1-st1",
+                      "name": "Biot-Savart and Ampere's Law",
+                      "slug": "biot-savart-and-amperes-law",
+                      "concepts": [
+                        {
+                          "id": "phy-u13-ch1-t1-st1-c1",
+                          "name": "Force on Moving Charge",
+                          "formula": "F = q(v x B)",
+                          "short_description": "Lorentz force and trajectory of charged particles."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u13-ch2",
+              "name": "Magnetism and Matter",
+              "slug": "magnetism-and-matter",
+              "class_level": 12,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 25,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 12 Chapter 5"],
+              "topics": [
+                {
+                  "id": "phy-u13-ch2-t1",
+                  "name": "Magnetic Properties",
+                  "slug": "magnetic-properties",
+                  "topic_weightage": 1,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 50,
+                  "pyq_frequency": 2,
+                  "subtopics": [
+                    {
+                      "id": "phy-u13-ch2-t1-st1",
+                      "name": "Para, Dia, and Ferromagnetism",
+                      "slug": "para-dia-and-ferromagnetism",
+                      "concepts": [
+                        {
+                          "id": "phy-u13-ch2-t1-st1-c1",
+                          "name": "Magnetic Dipole Moment",
+                          "formula": "m = NIA",
+                          "short_description": "Magnetic moment of current loops."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u14",
+          "name": "Electromagnetic Induction and Alternating Currents",
+          "slug": "electromagnetic-induction-and-alternating-currents",
+          "chapters": [
+            {
+              "id": "phy-u14-ch1",
+              "name": "Electromagnetic Induction",
+              "slug": "electromagnetic-induction",
+              "class_level": 12,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 45,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 12 Chapter 6"],
+              "topics": [
+                {
+                  "id": "phy-u14-ch1-t1",
+                  "name": "Faraday's and Lenz's Laws",
+                  "slug": "faradays-and-lenzs-laws",
+                  "topic_weightage": 2,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "phy-u14-ch1-t1-st1",
+                      "name": "Induced EMF and Current",
+                      "slug": "induced-emf-and-current",
+                      "concepts": [
+                        {
+                          "id": "phy-u14-ch1-t1-st1-c1",
+                          "name": "Motional EMF and Self/Mutual Inductance",
+                          "formula": "e = -dΦ/dt, e = Bvl",
+                          "short_description": "EMF induced by changing magnetic flux."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u14-ch2",
+              "name": "Alternating Current",
+              "slug": "alternating-current",
+              "class_level": 12,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 45,
+              "difficulty": 4,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 12 Chapter 7"],
+              "topics": [
+                {
+                  "id": "phy-u14-ch2-t1",
+                  "name": "AC Circuits and Resonance",
+                  "slug": "ac-circuits-and-resonance",
+                  "topic_weightage": 2,
+                  "difficulty": 4,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "phy-u14-ch2-t1-st1",
+                      "name": "LCR Circuits and Transformers",
+                      "slug": "lcr-circuits-and-transformers",
+                      "concepts": [
+                        {
+                          "id": "phy-u14-ch2-t1-st1-c1",
+                          "name": "Impedance and Resonance",
+                          "formula": "Z = √(R^2 + (XL - XC)^2)",
+                          "short_description": "Total opposition to AC and resonant frequency."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u15",
+          "name": "Electromagnetic Waves",
+          "slug": "electromagnetic-waves",
+          "chapters": [
+            {
+              "id": "phy-u15-ch1",
+              "name": "Electromagnetic Waves",
+              "slug": "electromagnetic-waves",
+              "class_level": 12,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 60,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 12 Chapter 8"],
+              "topics": [
+                {
+                  "id": "phy-u15-ch1-t1",
+                  "name": "EM Spectrum and Characteristics",
+                  "slug": "em-spectrum-and-characteristics",
+                  "topic_weightage": 4,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 60,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "phy-u15-ch1-t1-st1",
+                      "name": "Displacement Current and EM Spectrum",
+                      "slug": "displacement-current-and-em-spectrum",
+                      "concepts": [
+                        {
+                          "id": "phy-u15-ch1-t1-st1-c1",
+                          "name": "Applications of EM Waves",
+                          "formula": "",
+                          "short_description": "Uses of radio waves to gamma rays."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u16",
+          "name": "Optics",
+          "slug": "optics",
+          "chapters": [
+            {
+              "id": "phy-u16-ch1",
+              "name": "Ray Optics and Optical Instruments",
+              "slug": "ray-optics-and-optical-instruments",
+              "class_level": 12,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 70,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 12 Chapter 9"],
+              "topics": [
+                {
+                  "id": "phy-u16-ch1-t1",
+                  "name": "Reflection and Refraction",
+                  "slug": "reflection-and-refraction",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "formula-intensive",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u16-ch1-t1-st1",
+                      "name": "Mirrors and Lenses",
+                      "slug": "mirrors-and-lenses",
+                      "concepts": [
+                        {
+                          "id": "phy-u16-ch1-t1-st1-c1",
+                          "name": "Lens Maker's Formula",
+                          "formula": "1/f = (μ-1)(1/R1 - 1/R2)",
+                          "short_description": "Focal length of a lens based on its radii of curvature."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u16-ch2",
+              "name": "Wave Optics",
+              "slug": "wave-optics",
+              "class_level": 12,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 70,
+              "difficulty": 4,
+              "study_type": "analytical",
+              "ncert_references": ["Class 12 Chapter 10"],
+              "topics": [
+                {
+                  "id": "phy-u16-ch2-t1",
+                  "name": "Interference and Diffraction",
+                  "slug": "interference-and-diffraction",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 110,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u16-ch2-t1-st1",
+                      "name": "Young's Double Slit Experiment",
+                      "slug": "youngs-double-slit-experiment",
+                      "concepts": [
+                        {
+                          "id": "phy-u16-ch2-t1-st1-c1",
+                          "name": "Fringe Width",
+                          "formula": "β = λD/d",
+                          "short_description": "Distance between consecutive bright or dark fringes."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u17",
+          "name": "Dual Nature of Matter and Radiation",
+          "slug": "dual-nature-of-matter-and-radiation",
+          "chapters": [
+            {
+              "id": "phy-u17-ch1",
+              "name": "Dual Nature of Radiation and Matter",
+              "slug": "dual-nature-of-radiation-and-matter",
+              "class_level": 12,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 68,
+              "difficulty": 3,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 12 Chapter 11"],
+              "topics": [
+                {
+                  "id": "phy-u17-ch1-t1",
+                  "name": "Photoelectric Effect and Matter Waves",
+                  "slug": "photoelectric-effect-and-matter-waves",
+                  "topic_weightage": 4,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "phy-u17-ch1-t1-st1",
+                      "name": "Einstein's Equation and De Broglie Wavelength",
+                      "slug": "einsteins-equation-and-de-broglie-wavelength",
+                      "concepts": [
+                        {
+                          "id": "phy-u17-ch1-t1-st1-c1",
+                          "name": "De Broglie Relation",
+                          "formula": "λ = h/mv = h/p",
+                          "short_description": "Wave nature of particles."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u18",
+          "name": "Atoms and Nuclei",
+          "slug": "atoms-and-nuclei",
+          "chapters": [
+            {
+              "id": "phy-u18-ch1",
+              "name": "Atoms",
+              "slug": "atoms",
+              "class_level": 12,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 45,
+              "difficulty": 3,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 12 Chapter 12"],
+              "topics": [
+                {
+                  "id": "phy-u18-ch1-t1",
+                  "name": "Atomic Models",
+                  "slug": "atomic-models",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "phy-u18-ch1-t1-st1",
+                      "name": "Bohr Model and Hydrogen Spectrum",
+                      "slug": "bohr-model-and-hydrogen-spectrum",
+                      "concepts": [
+                        {
+                          "id": "phy-u18-ch1-t1-st1-c1",
+                          "name": "Bohr's Postulates and Energy Levels",
+                          "formula": "E_n = -13.6/n^2 eV",
+                          "short_description": "Quantized energy states of hydrogen atom."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "phy-u18-ch2",
+              "name": "Nuclei",
+              "slug": "nuclei",
+              "class_level": 12,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 35,
+              "difficulty": 3,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 12 Chapter 13"],
+              "topics": [
+                {
+                  "id": "phy-u18-ch2-t1",
+                  "name": "Nuclear Physics",
+                  "slug": "nuclear-physics",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "phy-u18-ch2-t1-st1",
+                      "name": "Mass Defect and Binding Energy",
+                      "slug": "mass-defect-and-binding-energy",
+                      "concepts": [
+                        {
+                          "id": "phy-u18-ch2-t1-st1-c1",
+                          "name": "Nuclear Fission and Fusion",
+                          "formula": "E = Δmc^2",
+                          "short_description": "Energy released in nuclear reactions."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u19",
+          "name": "Electronic Devices",
+          "slug": "electronic-devices",
+          "chapters": [
+            {
+              "id": "phy-u19-ch1",
+              "name": "Semiconductor Electronics",
+              "slug": "semiconductor-electronics",
+              "class_level": 12,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 3,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 12 Chapter 14"],
+              "topics": [
+                {
+                  "id": "phy-u19-ch1-t1",
+                  "name": "Semiconductors and Diodes",
+                  "slug": "semiconductors-and-diodes",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "phy-u19-ch1-t1-st1",
+                      "name": "p-n Junction and Zener Diode",
+                      "slug": "p-n-junction-and-zener-diode",
+                      "concepts": [
+                        {
+                          "id": "phy-u19-ch1-t1-st1-c1",
+                          "name": "Rectifiers and Voltage Regulators",
+                          "formula": "",
+                          "short_description": "Conversion of AC to DC and stabilizing voltage."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u19-ch1-t2",
+                  "name": "Logic Gates",
+                  "slug": "logic-gates",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 60,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "phy-u19-ch1-t2-st1",
+                      "name": "Boolean Algebra and Gates",
+                      "slug": "boolean-algebra-and-gates",
+                      "concepts": [
+                        {
+                          "id": "phy-u19-ch1-t2-st1-c1",
+                          "name": "OR, AND, NOT, NAND, NOR Gates",
+                          "formula": "",
+                          "short_description": "Basic building blocks of digital electronics."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-u20",
+          "name": "Experimental Skills",
+          "slug": "experimental-skills",
+          "chapters": [
+            {
+              "id": "phy-u20-ch1",
+              "name": "Experiments and Activities",
+              "slug": "experiments-and-activities",
+              "class_level": 12,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 30,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 & 12 Lab Manuals"],
+              "topics": [
+                {
+                  "id": "phy-u20-ch1-t1",
+                  "name": "Vernier Calipers and Screw Gauge",
+                  "slug": "vernier-calipers-and-screw-gauge",
+                  "topic_weightage": 1,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 40,
+                  "pyq_frequency": 3,
+                  "subtopics": [
+                    {
+                      "id": "phy-u20-ch1-t1-st1",
+                      "name": "Measurement Techniques",
+                      "slug": "measurement-techniques",
+                      "concepts": [
+                        {
+                          "id": "phy-u20-ch1-t1-st1-c1",
+                          "name": "Least Count and Zero Error",
+                          "formula": "LC = 1 MSD - 1 VSD",
+                          "short_description": "Finding least count and correcting zero errors."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "phy-u20-ch1-t2",
+                  "name": "Galvanometer and Meter Bridge",
+                  "slug": "galvanometer-and-meter-bridge",
+                  "topic_weightage": 1,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 50,
+                  "pyq_frequency": 4,
+                  "subtopics": [
+                    {
+                      "id": "phy-u20-ch1-t2-st1",
+                      "name": "Electrical Experiments",
+                      "slug": "electrical-experiments",
+                      "concepts": [
+                        {
+                          "id": "phy-u20-ch1-t2-st1-c1",
+                          "name": "Half Deflection Method",
+                          "formula": "",
+                          "short_description": "Finding resistance and figure of merit."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sub-chem",
+      "name": "Chemistry",
+      "slug": "chemistry",
+      "color": "#10B981",
+      "icon": "flask",
+      "total_weightage": 25,
+      "units": [
+        {
+          "id": "chem-physical",
+          "name": "Physical Chemistry",
+          "slug": "physical-chemistry",
+          "chapters": [
+            {
+              "id": "chem-phy-ch1",
+              "name": "Some Basic Concepts in Chemistry",
+              "slug": "some-basic-concepts-in-chemistry",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 3,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 11 Chapter 1"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch1-t1",
+                  "name": "Mole Concept and Stoichiometry",
+                  "slug": "mole-concept-and-stoichiometry",
+                  "topic_weightage": 4,
+                  "difficulty": 3,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 150,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch1-t1-st1",
+                      "name": "Atomic and Molecular Masses",
+                      "slug": "atomic-and-molecular-masses",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch1-t1-st1-c1",
+                          "name": "Mole Concept",
+                          "formula": "n = mass / Molar mass",
+                          "short_description": "Calculating number of moles from given mass."
+                        }
+                      ]
+                    },
+                    {
+                      "id": "chem-phy-ch1-t1-st2",
+                      "name": "Chemical Equations and Stoichiometry",
+                      "slug": "chemical-equations-and-stoichiometry",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch1-t1-st2-c1",
+                          "name": "Limiting Reagent and Percentage Composition",
+                          "formula": "",
+                          "short_description": "Determining product yield based on limiting reagent."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-phy-ch2",
+              "name": "Atomic Structure",
+              "slug": "atomic-structure",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 3,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 2"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch2-t1",
+                  "name": "Quantum Mechanical Model",
+                  "slug": "quantum-mechanical-model",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch2-t1-st1",
+                      "name": "Quantum Numbers and Orbitals",
+                      "slug": "quantum-numbers-and-orbitals",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch2-t1-st1-c1",
+                          "name": "Heisenberg Uncertainty Principle",
+                          "formula": "Δx.Δp ≥ h/4π",
+                          "short_description": "Cannot determine exact position and momentum simultaneously."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-phy-ch3",
+              "name": "Chemical Bonding and Molecular Structure",
+              "slug": "chemical-bonding-and-molecular-structure",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 70,
+              "difficulty": 4,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 4"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch3-t1",
+                  "name": "Valence Bond Theory and Hybridization",
+                  "slug": "valence-bond-theory-and-hybridization",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch3-t1-st1",
+                      "name": "Types of Hybridization",
+                      "slug": "types-of-hybridization",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch3-t1-st1-c1",
+                          "name": "sp, sp2, sp3, dsp2, sp3d, sp3d2 Hybridization",
+                          "formula": "",
+                          "short_description": "Mixing of atomic orbitals to form new orbitals."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-phy-ch3-t2",
+                  "name": "Molecular Orbital Theory",
+                  "slug": "molecular-orbital-theory",
+                  "topic_weightage": 2,
+                  "difficulty": 5,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch3-t2-st1",
+                      "name": "Bond Order and Magnetic Properties",
+                      "slug": "bond-order-and-magnetic-properties",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch3-t2-st1-c1",
+                          "name": "Bond Order Calculation",
+                          "formula": "B.O. = 0.5(Nb - Na)",
+                          "short_description": "Difference between bonding and antibonding electrons."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-phy-ch4",
+              "name": "Chemical Thermodynamics",
+              "slug": "chemical-thermodynamics",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 4,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 11 Chapter 6"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch4-t1",
+                  "name": "Enthalpy and Spontaneity",
+                  "slug": "enthalpy-and-spontaneity",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 110,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch4-t1-st1",
+                      "name": "Gibbs Free Energy",
+                      "slug": "gibbs-free-energy",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch4-t1-st1-c1",
+                          "name": "Spontaneity Criteria",
+                          "formula": "ΔG = ΔH - TΔS",
+                          "short_description": "Relation between enthalpy, entropy, and spontaneity."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-phy-ch5",
+              "name": "Solutions",
+              "slug": "solutions",
+              "class_level": 12,
+              "chapter_weightage": 7,
+              "estimated_questions": 3,
+              "priority_score": 80,
+              "difficulty": 4,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 12 Chapter 2"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch5-t1",
+                  "name": "Colligative Properties",
+                  "slug": "colligative-properties",
+                  "topic_weightage": 5,
+                  "difficulty": 4,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 130,
+                  "pyq_frequency": 9,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch5-t1-st1",
+                      "name": "Depression in Freezing Point and Elevation in Boiling Point",
+                      "slug": "depression-in-freezing-point-and-elevation-in-boiling-point",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch5-t1-st1-c1",
+                          "name": "Van't Hoff Factor",
+                          "formula": "i = Normal molar mass / Observed molar mass",
+                          "short_description": "Extent of dissociation or association."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-phy-ch6",
+              "name": "Equilibrium",
+              "slug": "equilibrium",
+              "class_level": 11,
+              "chapter_weightage": 7,
+              "estimated_questions": 3,
+              "priority_score": 80,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 11 Chapter 7"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch6-t1",
+                  "name": "Chemical Equilibrium",
+                  "slug": "chemical-equilibrium",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch6-t1-st1",
+                      "name": "Le Chatelier's Principle",
+                      "slug": "le-chateliers-principle",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch6-t1-st1-c1",
+                          "name": "Equilibrium Constant (Kp and Kc)",
+                          "formula": "Kp = Kc(RT)^Δn",
+                          "short_description": "Relationship between gaseous and concentration equilibrium constants."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-phy-ch6-t2",
+                  "name": "Ionic Equilibrium",
+                  "slug": "ionic-equilibrium",
+                  "topic_weightage": 4,
+                  "difficulty": 5,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 140,
+                  "pyq_frequency": 9,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch6-t2-st1",
+                      "name": "pH and Buffer Solutions",
+                      "slug": "ph-and-buffer-solutions",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch6-t2-st1-c1",
+                          "name": "Henderson-Hasselbalch Equation",
+                          "formula": "pH = pKa + log([Salt]/[Acid])",
+                          "short_description": "pH calculation for buffer solutions."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-phy-ch7",
+              "name": "Redox Reactions and Electrochemistry",
+              "slug": "redox-reactions-and-electrochemistry",
+              "class_level": 12,
+              "chapter_weightage": 4,
+              "estimated_questions": 2,
+              "priority_score": 55,
+              "difficulty": 4,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 11 Chapter 8", "Class 12 Chapter 3"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch7-t1",
+                  "name": "Electrochemistry",
+                  "slug": "electrochemistry",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch7-t1-st1",
+                      "name": "Nernst Equation and Conductance",
+                      "slug": "nernst-equation-and-conductance",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch7-t1-st1-c1",
+                          "name": "Nernst Equation",
+                          "formula": "E = E° - (RT/nF)lnQ",
+                          "short_description": "Cell potential under non-standard conditions."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-phy-ch8",
+              "name": "Chemical Kinetics",
+              "slug": "chemical-kinetics",
+              "class_level": 12,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 68,
+              "difficulty": 4,
+              "study_type": "formula-intensive",
+              "ncert_references": ["Class 12 Chapter 4"],
+              "topics": [
+                {
+                  "id": "chem-phy-ch8-t1",
+                  "name": "Rate of Reaction and Order",
+                  "slug": "rate-of-reaction-and-order",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-phy-ch8-t1-st1",
+                      "name": "Arrhenius Equation",
+                      "slug": "arrhenius-equation",
+                      "concepts": [
+                        {
+                          "id": "chem-phy-ch8-t1-st1-c1",
+                          "name": "Activation Energy",
+                          "formula": "k = Ae^(-Ea/RT)",
+                          "short_description": "Temperature dependence of rate constant."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-inorganic",
+          "name": "Inorganic Chemistry",
+          "slug": "inorganic-chemistry",
+          "chapters": [
+            {
+              "id": "chem-inorg-ch1",
+              "name": "Classification of Elements and Periodicity in Properties",
+              "slug": "classification-of-elements-and-periodicity",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 60,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 3"],
+              "topics": [
+                {
+                  "id": "chem-inorg-ch1-t1",
+                  "name": "Periodic Trends",
+                  "slug": "periodic-trends",
+                  "topic_weightage": 4,
+                  "difficulty": 3,
+                  "study_type": "memory-conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-inorg-ch1-t1-st1",
+                      "name": "Atomic and Ionic Radii, Enthalpy",
+                      "slug": "atomic-and-ionic-radii-enthalpy",
+                      "concepts": [
+                        {
+                          "id": "chem-inorg-ch1-t1-st1-c1",
+                          "name": "Ionization Enthalpy and Electron Gain Enthalpy",
+                          "formula": "",
+                          "short_description": "Energy required to remove or add an electron."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-inorg-ch2",
+              "name": "P- Block Elements",
+              "slug": "p-block-elements",
+              "class_level": 12,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 4,
+              "study_type": "memory",
+              "ncert_references": ["Class 12 Chapter 7", "Class 11 Chapter 11"],
+              "topics": [
+                {
+                  "id": "chem-inorg-ch2-t1",
+                  "name": "Group 13 to 18 Elements",
+                  "slug": "group-13-to-18-elements",
+                  "topic_weightage": 5,
+                  "difficulty": 4,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 200,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "chem-inorg-ch2-t1-st1",
+                      "name": "Properties and Compounds",
+                      "slug": "properties-and-compounds",
+                      "concepts": [
+                        {
+                          "id": "chem-inorg-ch2-t1-st1-c1",
+                          "name": "Oxoacids and Hydrides",
+                          "formula": "",
+                          "short_description": "Chemical properties of p-block compounds."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-inorg-ch3",
+              "name": "d- and f-Block Elements",
+              "slug": "d-and-f-block-elements",
+              "class_level": 12,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 40,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 12 Chapter 8"],
+              "topics": [
+                {
+                  "id": "chem-inorg-ch3-t1",
+                  "name": "Transition Elements",
+                  "slug": "transition-elements",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 4,
+                  "subtopics": [
+                    {
+                      "id": "chem-inorg-ch3-t1-st1",
+                      "name": "Properties and Compounds",
+                      "slug": "properties-and-compounds",
+                      "concepts": [
+                        {
+                          "id": "chem-inorg-ch3-t1-st1-c1",
+                          "name": "KMnO4 and K2Cr2O7",
+                          "formula": "",
+                          "short_description": "Preparation and properties of potassium permanganate and dichromate."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-inorg-ch4",
+              "name": "Coordination Compounds",
+              "slug": "coordination-compounds",
+              "class_level": 12,
+              "chapter_weightage": 9,
+              "estimated_questions": 4,
+              "priority_score": 95,
+              "difficulty": 5,
+              "study_type": "analytical",
+              "ncert_references": ["Class 12 Chapter 5"],
+              "topics": [
+                {
+                  "id": "chem-inorg-ch4-t1",
+                  "name": "Bonding and Isomerism",
+                  "slug": "bonding-and-isomerism",
+                  "topic_weightage": 5,
+                  "difficulty": 5,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 140,
+                  "pyq_frequency": 10,
+                  "subtopics": [
+                    {
+                      "id": "chem-inorg-ch4-t1-st1",
+                      "name": "Crystal Field Theory",
+                      "slug": "crystal-field-theory",
+                      "concepts": [
+                        {
+                          "id": "chem-inorg-ch4-t1-st1-c1",
+                          "name": "Crystal Field Splitting",
+                          "formula": "Δo = 10 Dq",
+                          "short_description": "Splitting of d-orbitals in octahedral and tetrahedral fields."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-organic",
+          "name": "Organic Chemistry",
+          "slug": "organic-chemistry",
+          "chapters": [
+            {
+              "id": "chem-org-ch1",
+              "name": "Purification and Characterisation of Organic Compounds",
+              "slug": "purification-and-characterisation",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 20,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 12"],
+              "topics": [
+                {
+                  "id": "chem-org-ch1-t1",
+                  "name": "Methods of Purification",
+                  "slug": "methods-of-purification",
+                  "topic_weightage": 1,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 40,
+                  "pyq_frequency": 2,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch1-t1-st1",
+                      "name": "Chromatography and Distillation",
+                      "slug": "chromatography-and-distillation",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch1-t1-st1-c1",
+                          "name": "Principles of Purification",
+                          "formula": "",
+                          "short_description": "Basic techniques of organic compound purification."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-org-ch2",
+              "name": "Some Basic Principles of Organic Chemistry",
+              "slug": "some-basic-principles-of-organic-chemistry",
+              "class_level": 11,
+              "chapter_weightage": 9,
+              "estimated_questions": 4,
+              "priority_score": 95,
+              "difficulty": 4,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 12"],
+              "topics": [
+                {
+                  "id": "chem-org-ch2-t1",
+                  "name": "Isomerism and Reaction Mechanisms",
+                  "slug": "isomerism-and-reaction-mechanisms",
+                  "topic_weightage": 5,
+                  "difficulty": 4,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 180,
+                  "pyq_frequency": 10,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch2-t1-st1",
+                      "name": "Electronic Effects",
+                      "slug": "electronic-effects",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch2-t1-st1-c1",
+                          "name": "Inductive, Resonance, and Hyperconjugation",
+                          "formula": "",
+                          "short_description": "Displacement of electrons affecting stability."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-org-ch3",
+              "name": "Hydrocarbons",
+              "slug": "hydrocarbons",
+              "class_level": 11,
+              "chapter_weightage": 7,
+              "estimated_questions": 3,
+              "priority_score": 80,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 11 Chapter 13"],
+              "topics": [
+                {
+                  "id": "chem-org-ch3-t1",
+                  "name": "Alkanes, Alkenes, and Alkynes",
+                  "slug": "alkanes-alkenes-and-alkynes",
+                  "topic_weightage": 4,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 140,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch3-t1-st1",
+                      "name": "Mechanisms of Reactions",
+                      "slug": "mechanisms-of-reactions",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch3-t1-st1-c1",
+                          "name": "Markovnikov's and Anti-Markovnikov's Addition",
+                          "formula": "",
+                          "short_description": "Regiochemistry in addition reactions of alkenes."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-org-ch4",
+              "name": "Organic Compounds Containing Halogens",
+              "slug": "organic-compounds-containing-halogens",
+              "class_level": 12,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 4,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 12 Chapter 10"],
+              "topics": [
+                {
+                  "id": "chem-org-ch4-t1",
+                  "name": "Haloalkanes and Haloarenes",
+                  "slug": "haloalkanes-and-haloarenes",
+                  "topic_weightage": 5,
+                  "difficulty": 4,
+                  "study_type": "analytical",
+                  "estimated_study_minutes": 110,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch4-t1-st1",
+                      "name": "Substitution and Elimination Mechanisms",
+                      "slug": "substitution-and-elimination-mechanisms",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch4-t1-st1-c1",
+                          "name": "SN1, SN2, E1, E2 Reactions",
+                          "formula": "",
+                          "short_description": "Nucleophilic substitution and elimination mechanisms."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-org-ch5",
+              "name": "Organic Compounds Containing Oxygen",
+              "slug": "organic-compounds-containing-oxygen",
+              "class_level": 12,
+              "chapter_weightage": 9,
+              "estimated_questions": 4,
+              "priority_score": 85,
+              "difficulty": 5,
+              "study_type": "problem-solving",
+              "ncert_references": ["Class 12 Chapter 11", "Class 12 Chapter 12"],
+              "topics": [
+                {
+                  "id": "chem-org-ch5-t1",
+                  "name": "Alcohols, Phenols, and Ethers",
+                  "slug": "alcohols-phenols-and-ethers",
+                  "topic_weightage": 2,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch5-t1-st1",
+                      "name": "Properties and Reactions",
+                      "slug": "properties-and-reactions",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch5-t1-st1-c1",
+                          "name": "Reimer-Tiemann Reaction",
+                          "formula": "",
+                          "short_description": "Formylation of phenols."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-org-ch5-t2",
+                  "name": "Aldehydes, Ketones, and Carboxylic Acids",
+                  "slug": "aldehydes-ketones-and-carboxylic-acids",
+                  "topic_weightage": 7,
+                  "difficulty": 5,
+                  "study_type": "problem-solving",
+                  "estimated_study_minutes": 150,
+                  "pyq_frequency": 9,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch5-t2-st1",
+                      "name": "Name Reactions",
+                      "slug": "name-reactions",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch5-t2-st1-c1",
+                          "name": "Aldol Condensation and Cannizzaro Reaction",
+                          "formula": "",
+                          "short_description": "Reactions of carbonyl compounds."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-org-ch6",
+              "name": "Organic Compounds Containing Nitrogen",
+              "slug": "organic-compounds-containing-nitrogen",
+              "class_level": 12,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 4,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 12 Chapter 13"],
+              "topics": [
+                {
+                  "id": "chem-org-ch6-t1",
+                  "name": "Amines and Diazonium Salts",
+                  "slug": "amines-and-diazonium-salts",
+                  "topic_weightage": 5,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch6-t1-st1",
+                      "name": "Basicity of Amines",
+                      "slug": "basicity-of-amines",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch6-t1-st1-c1",
+                          "name": "Factors Affecting Basic Strength",
+                          "formula": "",
+                          "short_description": "Inductive effect and resonance on amine basicity."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-org-ch7",
+              "name": "Biomolecules",
+              "slug": "biomolecules",
+              "class_level": 12,
+              "chapter_weightage": 5,
+              "estimated_questions": 2,
+              "priority_score": 65,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 12 Chapter 14"],
+              "topics": [
+                {
+                  "id": "chem-org-ch7-t1",
+                  "name": "Carbohydrates, Proteins, and Nucleic Acids",
+                  "slug": "carbohydrates-proteins-and-nucleic-acids",
+                  "topic_weightage": 4,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch7-t1-st1",
+                      "name": "Structure and Functions",
+                      "slug": "structure-and-functions",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch7-t1-st1-c1",
+                          "name": "DNA and RNA Structure",
+                          "formula": "",
+                          "short_description": "Chemical constitution and double helix."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-org-ch8",
+              "name": "Principles Related to Practical Chemistry",
+              "slug": "principles-related-to-practical-chemistry",
+              "class_level": 12,
+              "chapter_weightage": 2,
+              "estimated_questions": 1,
+              "priority_score": 35,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 & 12 Lab Manuals"],
+              "topics": [
+                {
+                  "id": "chem-org-ch8-t1",
+                  "name": "Qualitative and Quantitative Analysis",
+                  "slug": "qualitative-and-quantitative-analysis",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 60,
+                  "pyq_frequency": 3,
+                  "subtopics": [
+                    {
+                      "id": "chem-org-ch8-t1-st1",
+                      "name": "Salt Analysis and Functional Group Tests",
+                      "slug": "salt-analysis-and-functional-group-tests",
+                      "concepts": [
+                        {
+                          "id": "chem-org-ch8-t1-st1-c1",
+                          "name": "Detection of Elements and Groups",
+                          "formula": "",
+                          "short_description": "Lassaigne's test and confirmatory tests."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sub-bio",
+      "name": "Biology",
+      "slug": "biology",
+      "color": "#8B5CF6",
+      "icon": "dna",
+      "total_weightage": 50,
+      "units": [
+        {
+          "id": "bio-u1",
+          "name": "Diversity in Living World",
+          "slug": "diversity-in-living-world",
+          "chapters": [
+            {
+              "id": "bio-u1-ch1",
+              "name": "The Living World",
+              "slug": "the-living-world",
+              "class_level": 11,
+              "chapter_weightage": 1,
+              "estimated_questions": 1,
+              "priority_score": 25,
+              "difficulty": 1,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 1"],
+              "topics": [
+                {
+                  "id": "bio-u1-ch1-t1",
+                  "name": "Taxonomy and Systematics",
+                  "slug": "taxonomy-and-systematics",
+                  "topic_weightage": 1,
+                  "difficulty": 1,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 30,
+                  "pyq_frequency": 2,
+                  "subtopics": [
+                    {
+                      "id": "bio-u1-ch1-t1-st1",
+                      "name": "Classification and Nomenclature",
+                      "slug": "classification-and-nomenclature",
+                      "concepts": [
+                        {
+                          "id": "bio-u1-ch1-t1-st1-c1",
+                          "name": "Binomial Nomenclature",
+                          "formula": "",
+                          "short_description": "System of naming organisms with two Latin names."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u1-ch2",
+              "name": "Biological Classification",
+              "slug": "biological-classification",
+              "class_level": 11,
+              "chapter_weightage": 3,
+              "estimated_questions": 2,
+              "priority_score": 50,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 2"],
+              "topics": [
+                {
+                  "id": "bio-u1-ch2-t1",
+                  "name": "Five Kingdom Classification",
+                  "slug": "five-kingdom-classification",
+                  "topic_weightage": 3,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 60,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "bio-u1-ch2-t1-st1",
+                      "name": "Monera, Protista, Fungi, Viruses",
+                      "slug": "monera-protista-fungi-viruses",
+                      "concepts": [
+                        {
+                          "id": "bio-u1-ch2-t1-st1-c1",
+                          "name": "Salient Features of Kingdoms",
+                          "formula": "",
+                          "short_description": "Characteristics and examples of Monera, Protista, Fungi."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u1-ch3",
+              "name": "Plant Kingdom",
+              "slug": "plant-kingdom",
+              "class_level": 11,
+              "chapter_weightage": 6,
+              "estimated_questions": 5,
+              "priority_score": 75,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 3"],
+              "topics": [
+                {
+                  "id": "bio-u1-ch3-t1",
+                  "name": "Classification of Plants",
+                  "slug": "classification-of-plants",
+                  "topic_weightage": 6,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "bio-u1-ch3-t1-st1",
+                      "name": "Algae, Bryophytes, Pteridophytes, Gymnosperms, Angiosperms",
+                      "slug": "algae-bryophytes-pteridophytes-gymnosperms-angiosperms",
+                      "concepts": [
+                        {
+                          "id": "bio-u1-ch3-t1-st1-c1",
+                          "name": "Life Cycles and Characteristics",
+                          "formula": "",
+                          "short_description": "Alternation of generations and distinguishing features."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u1-ch4",
+              "name": "Animal Kingdom",
+              "slug": "animal-kingdom",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 4,
+              "priority_score": 70,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 4"],
+              "topics": [
+                {
+                  "id": "bio-u1-ch4-t1",
+                  "name": "Classification of Animals",
+                  "slug": "classification-of-animals",
+                  "topic_weightage": 5,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 120,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "bio-u1-ch4-t1-st1",
+                      "name": "Non-chordates and Chordates",
+                      "slug": "non-chordates-and-chordates",
+                      "concepts": [
+                        {
+                          "id": "bio-u1-ch4-t1-st1-c1",
+                          "name": "Salient Features and Examples",
+                          "formula": "",
+                          "short_description": "Phylum level classification of non-chordates and class level of chordates."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio-u2",
+          "name": "Structural Organisation in Animals and Plants",
+          "slug": "structural-organisation-in-animals-and-plants",
+          "chapters": [
+            {
+              "id": "bio-u2-ch1",
+              "name": "Morphology of Flowering Plants",
+              "slug": "morphology-of-flowering-plants",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 4,
+              "priority_score": 70,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 5"],
+              "topics": [
+                {
+                  "id": "bio-u2-ch1-t1",
+                  "name": "Root, Stem, and Leaf",
+                  "slug": "root-stem-and-leaf",
+                  "topic_weightage": 2,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "bio-u2-ch1-t1-st1",
+                      "name": "Modifications and Functions",
+                      "slug": "modifications-and-functions",
+                      "concepts": [
+                        {
+                          "id": "bio-u2-ch1-t1-st1-c1",
+                          "name": "Regions of Root and Stem",
+                          "formula": "",
+                          "short_description": "Anatomical and morphological features."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "bio-u2-ch1-t2",
+                  "name": "Flower, Fruit, and Seed",
+                  "slug": "flower-fruit-and-seed",
+                  "topic_weightage": 3,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "bio-u2-ch1-t2-st1",
+                      "name": "Floral Characters and Families",
+                      "slug": "floral-characters-and-families",
+                      "concepts": [
+                        {
+                          "id": "bio-u2-ch1-t2-st1-c1",
+                          "name": "Malvaceae, Cruciferae, Leguminosae, Compositae, Graminae",
+                          "formula": "",
+                          "short_description": "Diagnostic features of prescribed families."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u2-ch2",
+              "name": "Anatomy of Flowering Plants",
+              "slug": "anatomy-of-flowering-plants",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 35,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 6"],
+              "topics": [
+                {
+                  "id": "bio-u2-ch2-t1",
+                  "name": "Tissue Systems",
+                  "slug": "tissue-systems",
+                  "topic_weightage": 2,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 4,
+                  "subtopics": [
+                    {
+                      "id": "bio-u2-ch2-t1-st1",
+                      "name": "Dicot and Monocot Anatomy",
+                      "slug": "dicot-and-monocot-anatomy",
+                      "concepts": [
+                        {
+                          "id": "bio-u2-ch2-t1-st1-c1",
+                          "name": "Secondary Growth",
+                          "formula": "",
+                          "short_description": "Vascular cambium and cork cambium formation."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u2-ch3",
+              "name": "Structural Organisation in Animals",
+              "slug": "structural-organisation-in-animals",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 40,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 7"],
+              "topics": [
+                {
+                  "id": "bio-u2-ch3-t1",
+                  "name": "Animal Tissues and Frog Anatomy",
+                  "slug": "animal-tissues-and-frog-anatomy",
+                  "topic_weightage": 3,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "bio-u2-ch3-t1-st1",
+                      "name": "Epithelial, Connective, Muscular, Neural Tissue",
+                      "slug": "epithelial-connective-muscular-neural-tissue",
+                      "concepts": [
+                        {
+                          "id": "bio-u2-ch3-t1-st1-c1",
+                          "name": "Types and Functions of Tissues",
+                          "formula": "",
+                          "short_description": "Structural and functional classification of tissues."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio-u3",
+          "name": "Cell Structure and Function",
+          "slug": "cell-structure-and-function",
+          "chapters": [
+            {
+              "id": "bio-u3-ch1",
+              "name": "Cell: The Unit of Life",
+              "slug": "cell-the-unit-of-life",
+              "class_level": 11,
+              "chapter_weightage": 6,
+              "estimated_questions": 5,
+              "priority_score": 75,
+              "difficulty": 3,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 8"],
+              "topics": [
+                {
+                  "id": "bio-u3-ch1-t1",
+                  "name": "Cell Theory and Cell Organelles",
+                  "slug": "cell-theory-and-cell-organelles",
+                  "topic_weightage": 6,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 110,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "bio-u3-ch1-t1-st1",
+                      "name": "Endomembrane System and Semi-autonomous Organelles",
+                      "slug": "endomembrane-system-and-semi-autonomous-organelles",
+                      "concepts": [
+                        {
+                          "id": "bio-u3-ch1-t1-st1-c1",
+                          "name": "Structure of Mitochondria and Plastids",
+                          "formula": "",
+                          "short_description": "Double membrane structure and DNA content."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u3-ch2",
+              "name": "Biomolecules",
+              "slug": "biomolecules",
+              "class_level": 11,
+              "chapter_weightage": 5,
+              "estimated_questions": 4,
+              "priority_score": 70,
+              "difficulty": 3,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 9"],
+              "topics": [
+                {
+                  "id": "bio-u3-ch2-t1",
+                  "name": "Proteins, Carbohydrates, and Lipids",
+                  "slug": "proteins-carbohydrates-and-lipids",
+                  "topic_weightage": 2,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "bio-u3-ch2-t1-st1",
+                      "name": "Metabolic Pathways",
+                      "slug": "metabolic-pathways",
+                      "concepts": [
+                        {
+                          "id": "bio-u3-ch2-t1-st1-c1",
+                          "name": "Enzymes and Catalysis",
+                          "formula": "",
+                          "short_description": "Properties and classification of enzymes."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u3-ch3",
+              "name": "Cell Cycle and Cell Division",
+              "slug": "cell-cycle-and-cell-division",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 45,
+              "difficulty": 3,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 10"],
+              "topics": [
+                {
+                  "id": "bio-u3-ch3-t1",
+                  "name": "Mitosis and Meiosis",
+                  "slug": "mitosis-and-meiosis",
+                  "topic_weightage": 3,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "bio-u3-ch3-t1-st1",
+                      "name": "Phases of Cell Cycle",
+                      "slug": "phases-of-cell-cycle",
+                      "concepts": [
+                        {
+                          "id": "bio-u3-ch3-t1-st1-c1",
+                          "name": "Significance of Meiosis",
+                          "formula": "",
+                          "short_description": "Reduction division and genetic variation."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio-u4",
+          "name": "Plant Physiology",
+          "slug": "plant-physiology",
+          "chapters": [
+            {
+              "id": "bio-u4-ch1",
+              "name": "Photosynthesis in Higher Plants",
+              "slug": "photosynthesis-in-higher-plants",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 50,
+              "difficulty": 4,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 13"],
+              "topics": [
+                {
+                  "id": "bio-u4-ch1-t1",
+                  "name": "Light and Dark Reactions",
+                  "slug": "light-and-dark-reactions",
+                  "topic_weightage": 3,
+                  "difficulty": 4,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 130,
+                  "pyq_frequency": 7,
+                  "subtopics": [
+                    {
+                      "id": "bio-u4-ch1-t1-st1",
+                      "name": "C3 and C4 Pathways",
+                      "slug": "c3-and-c4-pathways",
+                      "concepts": [
+                        {
+                          "id": "bio-u4-ch1-t1-st1-c1",
+                          "name": "Calvin Cycle and Hatch-Slack Pathway",
+                          "formula": "",
+                          "short_description": "Carbon fixation mechanisms in plants."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u4-ch2",
+              "name": "Respiration in Plants",
+              "slug": "respiration-in-plants",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 40,
+              "difficulty": 3,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 14"],
+              "topics": [
+                {
+                  "id": "bio-u4-ch2-t1",
+                  "name": "Glycolysis and TCA Cycle",
+                  "slug": "glycolysis-and-tca-cycle",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "memory-conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "bio-u4-ch2-t1-st1",
+                      "name": "Electron Transport System",
+                      "slug": "electron-transport-system",
+                      "concepts": [
+                        {
+                          "id": "bio-u4-ch2-t1-st1-c1",
+                          "name": "Oxidative Phosphorylation",
+                          "formula": "",
+                          "short_description": "ATP generation via electron transport chain."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u4-ch3",
+              "name": "Plant Growth and Development",
+              "slug": "plant-growth-and-development",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 40,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 15"],
+              "topics": [
+                {
+                  "id": "bio-u4-ch3-t1",
+                  "name": "Plant Growth Regulators",
+                  "slug": "plant-growth-regulators",
+                  "topic_weightage": 2,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 70,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "bio-u4-ch3-t1-st1",
+                      "name": "Auxins, Gibberellins, Cytokinins, ABA, Ethylene",
+                      "slug": "auxins-gibberellins-cytokinins-aba-ethylene",
+                      "concepts": [
+                        {
+                          "id": "bio-u4-ch3-t1-st1-c1",
+                          "name": "Physiological Effects",
+                          "formula": "",
+                          "short_description": "Role of hormones in plant growth and senescence."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio-u5",
+          "name": "Human Physiology",
+          "slug": "human-physiology",
+          "chapters": [
+            {
+              "id": "bio-u5-ch1",
+              "name": "Breathing and Exchange of Gases",
+              "slug": "breathing-and-exchange-of-gases",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 45,
+              "difficulty": 3,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 17"],
+              "topics": [
+                {
+                  "id": "bio-u5-ch1-t1",
+                  "name": "Respiratory System and Disorders",
+                  "slug": "respiratory-system-and-disorders",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "bio-u5-ch1-t1-st1",
+                      "name": "Transport of Gases",
+                      "slug": "transport-of-gases",
+                      "concepts": [
+                        {
+                          "id": "bio-u5-ch1-t1-st1-c1",
+                          "name": "Oxygen Dissociation Curve",
+                          "formula": "",
+                          "short_description": "Sigmoid curve showing oxygen binding to hemoglobin."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u5-ch2",
+              "name": "Body Fluids and Circulation",
+              "slug": "body-fluids-and-circulation",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 45,
+              "difficulty": 3,
+              "study_type": "memory-conceptual",
+              "ncert_references": ["Class 11 Chapter 18"],
+              "topics": [
+                {
+                  "id": "bio-u5-ch2-t1",
+                  "name": "Heart and Circulation",
+                  "slug": "heart-and-circulation",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 90,
+                  "pyq_frequency": 6,
+                  "subtopics": [
+                    {
+                      "id": "bio-u5-ch2-t1-st1",
+                      "name": "Cardiac Cycle and ECG",
+                      "slug": "cardiac-cycle-and-ecg",
+                      "concepts": [
+                        {
+                          "id": "bio-u5-ch2-t1-st1-c1",
+                          "name": "Double Circulation",
+                          "formula": "",
+                          "short_description": "Systemic and pulmonary circulation."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u5-ch3",
+              "name": "Excretory Products and their Elimination",
+              "slug": "excretory-products-and-their-elimination",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 40,
+              "difficulty": 3,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 19"],
+              "topics": [
+                {
+                  "id": "bio-u5-ch3-t1",
+                  "name": "Kidney Function and Regulation",
+                  "slug": "kidney-function-and-regulation",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "conceptual",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "bio-u5-ch3-t1-st1",
+                      "name": "Urine Formation and Dialysis",
+                      "slug": "urine-formation-and-dialysis",
+                      "concepts": [
+                        {
+                          "id": "bio-u5-ch3-t1-st1-c1",
+                          "name": "Countercurrent Mechanism",
+                          "formula": "",
+                          "short_description": "Concentration of urine in Loop of Henle."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u5-ch4",
+              "name": "Locomotion and Movement",
+              "slug": "locomotion-and-movement",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 35,
+              "difficulty": 2,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 20"],
+              "topics": [
+                {
+                  "id": "bio-u5-ch4-t1",
+                  "name": "Muscles and Skeletal System",
+                  "slug": "muscles-and-skeletal-system",
+                  "topic_weightage": 1,
+                  "difficulty": 2,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 60,
+                  "pyq_frequency": 3,
+                  "subtopics": [
+                    {
+                      "id": "bio-u5-ch4-t1-st1",
+                      "name": "Contractile Proteins and Joints",
+                      "slug": "contractile-proteins-and-joints",
+                      "concepts": [
+                        {
+                          "id": "bio-u5-ch4-t1-st1-c1",
+                          "name": "Sliding Filament Theory",
+                          "formula": "",
+                          "short_description": "Mechanism of muscle contraction."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u5-ch5",
+              "name": "Neural Control and Coordination",
+              "slug": "neural-control-and-coordination",
+              "class_level": 11,
+              "chapter_weightage": null,
+              "estimated_questions": 0,
+              "priority_score": 40,
+              "difficulty": 3,
+              "study_type": "conceptual",
+              "ncert_references": ["Class 11 Chapter 21"],
+              "topics": [
+                {
+                  "id": "bio-u5-ch5-t1",
+                  "name": "Nervous System",
+                  "slug": "nervous-system",
+                  "topic_weightage": 2,
+                  "difficulty": 3,
+                  "study_type": "memory-conceptual",
+                  "estimated_study_minutes": 80,
+                  "pyq_frequency": 5,
+                  "subtopics": [
+                    {
+                      "id": "bio-u5-ch5-t1-st1",
+                      "name": "Generation and Conduction of Nerve Impulse",
+                      "slug": "generation-and-conduction-of-nerve-impulse",
+                      "concepts": [
+                        {
+                          "id": "bio-u5-ch5-t1-st1-c1",
+                          "name": "Resting and Action Potential",
+                          "formula": "",
+                          "short_description": "Ion movements during nerve impulse transmission."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio-u5-ch6",
+              "name": "Chemical Coordination and Integration",
+              "slug": "chemical-coordination-and-integration",
+              "class_level": 11,
+              "chapter_weightage": 6,
+              "estimated_questions": 5,
+              "priority_score": 75,
+              "difficulty": 3,
+              "study_type": "memory",
+              "ncert_references": ["Class 11 Chapter 22"],
+              "topics": [
+                {
+                  "id": "bio-u5-ch6-t1",
+                  "name": "Endocrine Glands and Hormones",
+                  "slug": "endocrine-glands-and-hormones",
+                  "topic_weightage": 6,
+                  "difficulty": 3,
+                  "study_type": "memory",
+                  "estimated_study_minutes": 100,
+                  "pyq_frequency": 8,
+                  "subtopics": [
+                    {
+                      "id": "bio-u5-ch6-t1-st1",
+                      "name": "Hypothalamus, Pituitary, Thyroid, Adrenal, Pancreas",
+                      "slug": "hypothalamus-pituitary-thyroid-adrenal-pancreas",
+                      "concepts": [
+                        {
+                          "id": "bio-u5-ch6-t1-st1-c1",
+                          "name": "Hormonal Disorders",
+                          "formula": "",
+                          "short_description": "Hypo/hyperactivity diseases like Goiter, Diabetes."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio-u6",
+          "name": "Reproduction",
+          "slug": "reproduction",
+          "chapters": [
+            {
+              "id": "bio-u6-ch1",
+              "name": "Sexual Reproduction in Flowering Plants",
+              "slug": "sexual-reproduction-in-flowering-plants",
+              "class_level": 12,
+              "chapter_weightage": 6,
+              "estimated_questions": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

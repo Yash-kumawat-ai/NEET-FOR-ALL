@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { ArrowRight, CheckCircle2, Circle, PlayCircle } from "lucide-react"
-import { SUBJECT_COLORS } from "@/lib/mock/dashboard"
+import { SUBJECT_COLORS } from "@/lib/constants/subjects"
 import { cn } from "@/lib/utils"
 
 export type PlanItem = {

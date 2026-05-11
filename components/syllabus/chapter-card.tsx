@@ -17,6 +17,9 @@ export function ChapterCard({
   masteryPct: number
 }) {
   const accent = subjectAccent(subjectColor)
+  const importance = chapter.importance_band
+    ? importanceBadge(chapter.importance_band)
+    : null
 
   return (
     <Link
@@ -39,12 +42,26 @@ export function ChapterCard({
           </div>
           <div className="min-w-0 flex-1">
             <div className="flex items-center justify-between gap-2">
-              <span
-                className="inline-flex items-center rounded-full border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
-                style={{ borderColor: "var(--border)" }}
-              >
-                Class {chapter.class_level}
-              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                <span
+                  className="inline-flex items-center rounded-full border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
+                  style={{ borderColor: "var(--border)" }}
+                >
+                  Class {chapter.class_level}
+                </span>
+                {importance && (
+                  <span
+                    className="inline-flex items-center rounded-full border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider"
+                    style={{
+                      borderColor: importance.border,
+                      color: importance.text,
+                      background: importance.bg,
+                    }}
+                  >
+                    {importance.label}
+                  </span>
+                )}
+              </div>
               <span
                 className="font-mono text-[11px]"
                 style={{ color: accent.text }}
@@ -84,4 +101,38 @@ export function ChapterCard({
       </Card>
     </Link>
   )
+}
+
+function importanceBadge(band: string) {
+  const key = band.toLowerCase()
+  if (key === "critical" || key === "high") {
+    return {
+      label: "High",
+      text: "#ff7070",
+      border: "rgba(255,112,112,0.45)",
+      bg: "rgba(255,112,112,0.12)",
+    }
+  }
+  if (key === "medium") {
+    return {
+      label: "Medium",
+      text: "#ffc947",
+      border: "rgba(255,201,71,0.45)",
+      bg: "rgba(255,201,71,0.12)",
+    }
+  }
+  if (key === "low") {
+    return {
+      label: "Low",
+      text: "#00ff88",
+      border: "rgba(0,255,136,0.45)",
+      bg: "rgba(0,255,136,0.12)",
+    }
+  }
+  return {
+    label: band,
+    text: "var(--muted-foreground)",
+    border: "var(--border)",
+    bg: "rgba(255,255,255,0.04)",
+  }
 }

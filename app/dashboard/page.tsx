@@ -7,14 +7,7 @@ import { StatTiles } from "@/components/dashboard/stat-tiles"
 import { QuickActions } from "@/components/dashboard/quick-actions"
 import { InsightStrip } from "@/components/dashboard/insight-strip"
 import { UrgencySnapshot } from "@/components/dashboard/urgency-snapshot"
-
-import { getDailyPlan } from "@/lib/intelligence/daily-plan"
-import { getDashboardInsights } from "@/lib/intelligence/insights"
-import { getUrgencyQueue } from "@/lib/intelligence/urgency"
-import {
-  getStatTilesData,
-  getStreakData,
-} from "@/lib/intelligence/dashboard-queries"
+import { getDashboardData } from "@/lib/intelligence/dashboard-agg"
 import type { DailyPlanItem } from "@/lib/intelligence/types"
 
 function difficultyLabel(d: number): "Easy" | "Medium" | "Hard" {
@@ -31,14 +24,10 @@ function normalizeSubject(name: string): "Physics" | "Chemistry" | "Biology" {
 
 function reasonLabel(r: DailyPlanItem["reason"]): string {
   switch (r) {
-    case "critical_revision":
-      return "Critical revision"
-    case "soon_revision":
-      return "Due for review"
-    case "weak_subject":
-      return "Weak area"
-    case "high_yield_new":
-      return "High-yield · New"
+    case "critical_revision": return "Critical revision"
+    case "soon_revision": return "Due for review"
+    case "weak_subject": return "Weak area"
+    case "high_yield_new": return "High-yield · New"
   }
 }
 
@@ -65,58 +54,34 @@ function planSubheading(plan: DailyPlanItem[]): string {
 
 export default async function DashboardPage() {
   const supabase = await createClient()
-  const {
-    data: { user },
-  } = await supabase.auth.getUser()
+  const { data: { user } } = await supabase.auth.getUser()
   if (!user) redirect("/auth/login")
 
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("full_name")
-    .eq("id", user.id)
-    .maybeSingle()
-
-  const [
-    dailyPlan,
-    insights,
-    urgencyQueue,
-    tiles,
-    streakData,
-  ] = await Promise.all([
-    getDailyPlan(user.id, 4),
-    getDashboardInsights(user.id, 3),
-    getUrgencyQueue(user.id, 50),
-    getStatTilesData(user.id),
-    getStreakData(user.id),
-  ])
-
-  const fullName =
-    profile?.full_name ||
-    (user.user_metadata?.full_name as string | undefined) ||
-    user.email?.split("@")[0] ||
-    "Student"
-
-  const planItems = dailyPlan.map(toPlanItem)
+  const data = await getDashboardData(user.id)
+  const planItems = data.dailyPlan.map(toPlanItem)
 
   return (
     <div className="flex flex-col gap-6 pb-12">
-      <Welcome fullName={fullName} />
+      <Welcome
+        fullName={data.fullName}
+        xp={data.xp}
+        level={data.level}
+        nextLevelXp={data.nextLevelXp}
+      />
 
       <div className="px-4 sm:px-6 lg:px-8">
-        <InsightStrip insights={insights} />
+        <InsightStrip insights={data.insights} />
       </div>
 
       <div className="grid grid-cols-1 gap-5 px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
-        {/* Left column (wider) */}
         <div className="flex flex-col gap-5 lg:col-span-2">
-          <TodaysPlan items={planItems} subheading={planSubheading(dailyPlan)} />
-          <UrgencySnapshot queue={urgencyQueue} />
+          <TodaysPlan items={planItems} subheading={planSubheading(data.dailyPlan)} />
+          <UrgencySnapshot queue={data.urgencyQueue} />
         </div>
 
-        {/* Right column */}
         <div className="flex flex-col gap-5">
-          <StreakCard streak={streakData.streak} activeDays={streakData.activeDays} />
-          <StatTiles data={tiles} />
+          <StreakCard streak={data.streakData.streak} activeDays={data.streakData.activeDays} />
+          <StatTiles data={data.statTiles} />
           <QuickActions />
         </div>
       </div>

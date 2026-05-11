@@ -7,6 +7,13 @@ import {
   type TopicProgressRow,
 } from "@/lib/syllabus/queries"
 
+const STUDY_LABEL: Record<string, string> = {
+  theory: "Theory",
+  numericals: "Numericals",
+  mixed: "Mixed",
+  practical: "Practical",
+}
+
 export function TopicRow({
   topic,
   href,
@@ -72,6 +79,14 @@ export function TopicRow({
             <span className="font-mono" style={{ color: accent.text }}>
               {topic.neet_weightage.toFixed(1)}% wt
             </span>
+            {topic.study_type && (
+              <span className="rounded-full border border-[var(--border)] px-2 py-0.5 font-mono uppercase tracking-wider">
+                {STUDY_LABEL[topic.study_type] ?? topic.study_type}
+              </span>
+            )}
+            {typeof topic.pyq_frequency === "number" && (
+              <span className="font-mono">{topic.pyq_frequency} PYQs</span>
+            )}
             <span className="flex items-center gap-1">
               <Clock className="h-3 w-3" />
               {topic.estimated_minutes ?? 30}m

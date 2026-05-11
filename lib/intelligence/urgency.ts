@@ -12,10 +12,12 @@ import { daysSince, modeledRetention } from "./memory"
  * Result is 0..100 on a single ranked queue.
  */
 
-const W_FORGETTING = 0.55
-const W_WEIGHTAGE = 0.2
+const W_FORGETTING = 0.4
+const W_IMPORTANCE = 0.2
+const W_WEIGHTAGE = 0.15
+const W_PYQ = 0.1
 const W_DIFFICULTY = 0.1
-const W_CONFIDENCE_GAP = 0.15
+const W_CONFIDENCE_GAP = 0.05
 
 function bandFor(score: number, daysSinceStudied: number | null): UrgencyBand {
   if (daysSinceStudied == null) return "fresh"
@@ -28,14 +30,19 @@ function bandFor(score: number, daysSinceStudied: number | null): UrgencyBand {
 function reasonFor(opts: {
   retention: number
   weightage: number
+  pyqFrequency: number
+  importanceBand: string | null
   daysSinceStudied: number | null
   averageConfidence: number | null
 }): string {
-  const { retention, weightage, daysSinceStudied, averageConfidence } = opts
+  const { retention, weightage, pyqFrequency, importanceBand, daysSinceStudied, averageConfidence } = opts
   if (daysSinceStudied == null) return "Never studied"
+  if (importanceBand === "critical") return "Critical chapter importance"
+  if (importanceBand === "high") return "High-importance chapter"
   if (retention < 40) return `Retention ${Math.round(retention)}% — likely forgotten`
   if (averageConfidence != null && averageConfidence < 40)
     return "Low confidence on recent attempts"
+  if (pyqFrequency >= 7) return "High PYQ frequency"
   if (weightage >= 4) return `High-yield topic (${weightage.toFixed(1)}% NEET)`
   if (daysSinceStudied > 14) return `${Math.round(daysSinceStudied)} days since last review`
   return "On schedule"
@@ -59,12 +66,12 @@ export async function getUrgencyQueue(userId: string, limit = 200): Promise<Urge
   const { data: topicsData, error: topicsErr } = await supabase
     .from("topics")
     .select(
-      `id, slug, name, difficulty, neet_weightage, estimated_minutes,
-       chapter:chapters!inner(slug, name,
+      `id, slug, name, difficulty, neet_weightage, topic_weightage, pyq_frequency, estimated_minutes,
+       chapter:chapters!inner(slug, name, importance_score, importance_band,
          subject:subjects!inner(slug, name, color)
        )`,
     )
-    .order("neet_weightage", { ascending: false })
+    .order("topic_weightage", { ascending: false })
     .limit(limit)
 
   if (topicsErr || !topicsData) return []
@@ -75,10 +82,14 @@ export async function getUrgencyQueue(userId: string, limit = 200): Promise<Urge
     name: string
     difficulty: number
     neet_weightage: number
+    topic_weightage: number | null
+    pyq_frequency: number | null
     estimated_minutes: number | null
     chapter: {
       slug: string
       name: string
+      importance_score: number | null
+      importance_band: string | null
       subject: { slug: string; name: string; color: string }
     }
   }
@@ -169,15 +180,29 @@ export async function getUrgencyQueue(userId: string, limit = 200): Promise<Urge
     const avgConfidence =
       agg && agg.confidenceCount > 0 ? agg.confidenceSum / agg.confidenceCount : null
 
+    const topicWeightage = t.topic_weightage ?? t.neet_weightage ?? 0
+    const importanceScore = t.chapter.importance_score ?? 50
+    const importanceBandBoost = t.chapter.importance_band === "critical"
+      ? 10
+      : t.chapter.importance_band === "high"
+        ? 5
+        : t.chapter.importance_band === "low"
+          ? -5
+          : 0
+
     // Components, each 0..100
     const forgettingComp = dSince == null ? 50 : 100 - retention
-    const weightageComp = Math.min(100, t.neet_weightage * 20) // 5% weightage maxes out
+    const weightageComp = Math.min(100, topicWeightage * 20) // 5% weightage maxes out
+    const pyqComp = Math.min(100, (t.pyq_frequency ?? 0) * 10) // 0..10 => 0..100
+    const importanceComp = clamp(importanceScore + importanceBandBoost, 0, 100)
     const difficultyComp = ((t.difficulty - 1) / 4) * 100
     const confidenceGapComp = avgConfidence == null ? 30 : 100 - avgConfidence
 
     const score = Math.round(
       W_FORGETTING * forgettingComp +
+        W_IMPORTANCE * importanceComp +
         W_WEIGHTAGE * weightageComp +
+        W_PYQ * pyqComp +
         W_DIFFICULTY * difficultyComp +
         W_CONFIDENCE_GAP * confidenceGapComp,
     )
@@ -195,7 +220,7 @@ export async function getUrgencyQueue(userId: string, limit = 200): Promise<Urge
       subjectColor: t.chapter.subject.color,
       retention,
       daysSinceStudied: dSince == null ? null : Math.round(dSince),
-      weightage: t.neet_weightage ?? 0,
+      weightage: topicWeightage,
       difficulty: t.difficulty,
       averageConfidence: avgConfidence == null ? null : Math.round(avgConfidence),
       recentAccuracy,
@@ -203,7 +228,9 @@ export async function getUrgencyQueue(userId: string, limit = 200): Promise<Urge
       band,
       reason: reasonFor({
         retention,
-        weightage: t.neet_weightage ?? 0,
+        weightage: topicWeightage,
+        pyqFrequency: t.pyq_frequency ?? 0,
+        importanceBand: t.chapter.importance_band ?? null,
         daysSinceStudied: dSince,
         averageConfidence: avgConfidence,
       }),
