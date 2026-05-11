@@ -88,7 +88,18 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Units of measurements" },
+                { "name": "System of Units" },
+                { "name": "SI Units" },
+                { "name": "Fundamental units" },
+                { "name": "Derived units" },
+                { "name": "Least count" },
+                { "name": "Significant figures" },
+                { "name": "Errors in measurements" },
+                { "name": "Dimensions of physical quantities" },
+                { "name": "Dimensional analysis" },
+                { "name": "Applications of dimensional analysis" }
               ]
             }
           ]
@@ -147,7 +158,21 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Motion in a Straight Line" },
+                { "name": "Frame of reference" },
+                { "name": "Motion in a straight line" },
+                { "name": "Position-time graph" },
+                { "name": "Speed" },
+                { "name": "Velocity" },
+                { "name": "Uniform motion" },
+                { "name": "Non-uniform motion" },
+                { "name": "Average speed" },
+                { "name": "Instantaneous velocity" },
+                { "name": "Uniformly accelerated motion" },
+                { "name": "Velocity-time graph" },
+                { "name": "Position-time graph" },
+                { "name": "Relations for uniformly accelerated motion" }
               ]
             },
             {
@@ -224,7 +249,19 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Scalars" },
+                { "name": "Vectors" },
+                { "name": "Vector addition" },
+                { "name": "Vector subtraction" },
+                { "name": "Scalar product" },
+                { "name": "Vector product" },
+                { "name": "Unit vector" },
+                { "name": "Resolution of vectors" },
+                { "name": "Motion in a Plane" },
+                { "name": "Relative velocity" },
+                { "name": "Projectile motion" },
+                { "name": "Uniform circular motion" }
               ]
             }
           ]
@@ -295,7 +332,30 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Newton's Laws of Motion" },
+                { "name": "Force and inertia" },
+                { "name": "Newton's First Law of Motion" },
+                { "name": "Momentum" },
+                { "name": "Newton's Second Law of Motion" },
+                { "name": "Impulse" },
+                { "name": "Newton's Third Law of Motion" },
+                { "name": "Conservation Laws" },
+                { "name": "Law of conservation of linear momentum" },
+                { "name": "Applications of conservation of linear momentum" },
+                { "name": "Equilibrium of Forces" },
+                { "name": "Equilibrium of concurrent forces" },
+                { "name": "Friction" },
+                { "name": "Static friction" },
+                { "name": "Kinetic friction" },
+                { "name": "Laws of friction" },
+                { "name": "Rolling friction" },
+                { "name": "Circular Motion" },
+                { "name": "Dynamics of uniform circular motion" },
+                { "name": "Centripetal force" },
+                { "name": "Applications of centripetal force" },
+                { "name": "Vehicle on a level circular road" },
+                { "name": "Vehicle on a banked road" }
               ]
             }
           ]
@@ -366,7 +426,25 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Work and Energy" },
+                { "name": "Work done by a constant force" },
+                { "name": "Work done by a variable force" },
+                { "name": "Kinetic energy" },
+                { "name": "Potential energy" },
+                { "name": "Work-energy theorem" },
+                { "name": "Power" },
+                { "name": "Conservation of Mechanical Energy" },
+                { "name": "Potential energy of spring" },
+                { "name": "Conservation of mechanical energy" },
+                { "name": "Conservative forces" },
+                { "name": "Non-conservative forces" },
+                { "name": "Circular Motion and Collisions" },
+                { "name": "Motion in a vertical circle" },
+                { "name": "Elastic collisions" },
+                { "name": "Inelastic collisions" },
+                { "name": "Collisions in one dimension" },
+                { "name": "Collisions in two dimensions" }
               ]
             }
           ]
@@ -425,7 +503,29 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Centre of Mass" },
+                { "name": "Centre of mass of a two-particle system" },
+                { "name": "Centre of mass of a rigid body" },
+                { "name": "Rotational Dynamics" },
+                { "name": "Basic concepts of rotational motion" },
+                { "name": "Moment of force" },
+                { "name": "Torque" },
+                { "name": "Angular momentum" },
+                { "name": "Conservation of angular momentum" },
+                { "name": "Applications of angular momentum conservation" },
+                { "name": "Moment of Inertia" },
+                { "name": "Moment of inertia" },
+                { "name": "Radius of gyration" },
+                { "name": "Values of moments of inertia for simple geometrical objects" },
+                { "name": "Parallel axis theorem" },
+                { "name": "Perpendicular axis theorem" },
+                { "name": "Applications of axis theorems" },
+                { "name": "Equilibrium and Rotational Equations" },
+                { "name": "Equilibrium of rigid bodies" },
+                { "name": "Rigid body rotation" },
+                { "name": "Equations of rotational motion" },
+                { "name": "Comparison of linear and rotational motion" }
               ]
             }
           ]
@@ -496,7 +596,19 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Universal law of gravitation" },
+                { "name": "Acceleration due to gravity" },
+                { "name": "Variation of acceleration due to gravity with altitude" },
+                { "name": "Variation of acceleration due to gravity with depth" },
+                { "name": "Kepler's laws of planetary motion" },
+                { "name": "Gravitational potential energy" },
+                { "name": "Gravitational potential" },
+                { "name": "Escape velocity" },
+                { "name": "Motion of satellites" },
+                { "name": "Orbital velocity" },
+                { "name": "Time period of satellites" },
+                { "name": "Energy of satellites" }
               ]
             }
           ]
@@ -542,7 +654,14 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Elasticity" },
+                { "name": "Elastic behaviour" },
+                { "name": "Stress-strain relationship" },
+                { "name": "Hooke's law" },
+                { "name": "Young's modulus" },
+                { "name": "Bulk modulus" },
+                { "name": "Modulus of rigidity" }
               ]
             },
             {
@@ -606,7 +725,30 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Fluid Mechanics" },
+                { "name": "Pressure due to fluid column" },
+                { "name": "Pascal's law" },
+                { "name": "Applications of Pascal's law" },
+                { "name": "Effect of gravity on fluid pressure" },
+                { "name": "Viscosity and Fluid Flow" },
+                { "name": "Viscosity" },
+                { "name": "Stokes' law" },
+                { "name": "Terminal velocity" },
+                { "name": "Streamline flow" },
+                { "name": "Turbulent flow" },
+                { "name": "Critical velocity" },
+                { "name": "Bernoulli's principle" },
+                { "name": "Applications of Bernoulli's principle" },
+                { "name": "Surface Tension" },
+                { "name": "Surface energy" },
+                { "name": "Surface tension" },
+                { "name": "Angle of contact" },
+                { "name": "Excess pressure across curved surfaces" },
+                { "name": "Applications of surface tension" },
+                { "name": "Drops" },
+                { "name": "Bubbles" },
+                { "name": "Capillary rise" }
               ]
             },
             {
@@ -645,7 +787,19 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Heat and Thermal Properties" },
+                { "name": "Heat" },
+                { "name": "Temperature" },
+                { "name": "Thermal expansion" },
+                { "name": "Specific heat capacity" },
+                { "name": "Calorimetry" },
+                { "name": "Change of state" },
+                { "name": "Latent heat" },
+                { "name": "Heat Transfer" },
+                { "name": "Conduction" },
+                { "name": "Convection" },
+                { "name": "Radiation" }
               ]
             }
           ]
@@ -691,7 +845,22 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Thermal Equilibrium" },
+                { "name": "Thermal equilibrium" },
+                { "name": "Zeroth law of thermodynamics" },
+                { "name": "Concept of temperature" },
+                { "name": "First Law of Thermodynamics" },
+                { "name": "Heat" },
+                { "name": "Work" },
+                { "name": "Internal energy" },
+                { "name": "First law of thermodynamics" },
+                { "name": "Isothermal processes" },
+                { "name": "Adiabatic processes" },
+                { "name": "Second Law of Thermodynamics" },
+                { "name": "Reversible processes" },
+                { "name": "Irreversible processes" },
+                { "name": "Second law of thermodynamics" }
               ]
             }
           ]
@@ -737,7 +906,21 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Equation of state of a perfect gas" },
+                { "name": "Work done on compressing a gas" },
+                { "name": "Kinetic Theory" },
+                { "name": "Assumptions of kinetic theory of gases" },
+                { "name": "Concept of pressure" },
+                { "name": "Kinetic interpretation of temperature" },
+                { "name": "RMS speed of gas molecules" },
+                { "name": "Degrees of freedom" },
+                { "name": "Equipartition of Energy" },
+                { "name": "Law of equipartition of energy" },
+                { "name": "Applications to specific heat capacities of gases" },
+                { "name": "Other Concepts" },
+                { "name": "Mean free path" },
+                { "name": "Avogadro's number" }
               ]
             }
           ]
@@ -783,7 +966,25 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Oscillations" },
+                { "name": "Periodic motion" },
+                { "name": "Time period" },
+                { "name": "Frequency" },
+                { "name": "Displacement as a function of time" },
+                { "name": "Periodic functions" },
+                { "name": "Simple Harmonic Motion" },
+                { "name": "Simple harmonic motion (SHM)" },
+                { "name": "Equation of SHM" },
+                { "name": "Phase of SHM" },
+                { "name": "Oscillation of a spring" },
+                { "name": "Restoring force" },
+                { "name": "Force constant" },
+                { "name": "Energy in SHM" },
+                { "name": "Kinetic energy" },
+                { "name": "Potential energy" },
+                { "name": "Simple Pendulum" },
+                { "name": "Derivation of time period of simple pendulum" }
               ]
             },
             {
@@ -822,7 +1023,21 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Wave Motion" },
+                { "name": "Wave motion" },
+                { "name": "Longitudinal waves" },
+                { "name": "Transverse waves" },
+                { "name": "Speed of travelling wave" },
+                { "name": "Displacement relation for progressive waves" },
+                { "name": "Superposition and Standing Waves" },
+                { "name": "Principle of superposition" },
+                { "name": "Reflection of waves" },
+                { "name": "Standing waves in strings" },
+                { "name": "Standing waves in organ pipes" },
+                { "name": "Fundamental mode" },
+                { "name": "Harmonics" },
+                { "name": "Beats" }
               ]
             }
           ]
@@ -868,7 +1083,29 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Electric Charges and Coulomb's Law" },
+                { "name": "Electric charges" },
+                { "name": "Conservation of charge" },
+                { "name": "Coulomb's law" },
+                { "name": "Forces between two point charges" },
+                { "name": "Forces between multiple charges" },
+                { "name": "Superposition principle" },
+                { "name": "Continuous charge distribution" },
+                { "name": "Electric Field" },
+                { "name": "Electric field" },
+                { "name": "Electric field due to point charge" },
+                { "name": "Electric field lines" },
+                { "name": "Electric dipole" },
+                { "name": "Electric field due to dipole" },
+                { "name": "Torque on dipole in uniform electric field" },
+                { "name": "Electric Flux and Gauss Law" },
+                { "name": "Electric flux" },
+                { "name": "Gauss's law" },
+                { "name": "Applications of Gauss Law" },
+                { "name": "Infinitely long uniformly charged straight wire" },
+                { "name": "Uniformly charged infinite plane sheet" },
+                { "name": "Uniformly charged thin spherical shell" }
               ]
             },
             {
@@ -907,7 +1144,26 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Electric Potential" },
+                { "name": "Electric potential" },
+                { "name": "Electric potential due to point charge" },
+                { "name": "Electric potential due to dipole" },
+                { "name": "Potential difference" },
+                { "name": "Equipotential surfaces" },
+                { "name": "Electric potential energy of two-point charges" },
+                { "name": "Potential energy of electric dipole in electrostatic field" },
+                { "name": "Capacitors and Dielectrics" },
+                { "name": "Conductors and insulators" },
+                { "name": "Dielectrics" },
+                { "name": "Electric polarization" },
+                { "name": "Capacitors" },
+                { "name": "Capacitance" },
+                { "name": "Combination of capacitors in series" },
+                { "name": "Combination of capacitors in parallel" },
+                { "name": "Parallel plate capacitor" },
+                { "name": "Capacitor with dielectric medium" },
+                { "name": "Energy stored in capacitor" }
               ]
             }
           ]
@@ -978,7 +1234,35 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Electric current" },
+                { "name": "Drift velocity" },
+                { "name": "Mobility" },
+                { "name": "Relation between drift velocity and electric current" },
+                { "name": "Ohm's law" },
+                { "name": "Electrical resistance" },
+                { "name": "V-I characteristics of Ohmic conductors" },
+                { "name": "V-I characteristics of non-ohmic conductors" },
+                { "name": "Electrical energy" },
+                { "name": "Electrical power" },
+                { "name": "Electrical resistivity" },
+                { "name": "Electrical conductivity" },
+                { "name": "Combination of Resistors" },
+                { "name": "Series combination" },
+                { "name": "Parallel combination" },
+                { "name": "Temperature Effects" },
+                { "name": "Temperature dependence of resistance" },
+                { "name": "Cells and Circuits" },
+                { "name": "Internal resistance of cell" },
+                { "name": "Potential difference" },
+                { "name": "EMF of cell" },
+                { "name": "Combination of cells in series" },
+                { "name": "Combination of cells in parallel" },
+                { "name": "Kirchhoff Laws and Bridges" },
+                { "name": "Kirchhoff's laws" },
+                { "name": "Applications of Kirchhoff's laws" },
+                { "name": "Wheatstone bridge" },
+                { "name": "Metre bridge" }
               ]
             }
           ]
@@ -1024,7 +1308,25 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Magnetic Effects of Current" },
+                { "name": "Biot-Savart law" },
+                { "name": "Application of Biot-Savart law to circular loop" },
+                { "name": "Ampere's law" },
+                { "name": "Applications of Ampere's law" },
+                { "name": "Infinite straight wire" },
+                { "name": "Solenoid" },
+                { "name": "Magnetic Force" },
+                { "name": "Force on moving charge in electric and magnetic field" },
+                { "name": "Force on current carrying conductor" },
+                { "name": "Force between two parallel current carrying conductors" },
+                { "name": "Definition of ampere" },
+                { "name": "Torque and Measuring Instruments" },
+                { "name": "Torque on current loop" },
+                { "name": "Moving coil galvanometer" },
+                { "name": "Sensitivity of galvanometer" },
+                { "name": "Conversion of galvanometer into ammeter" },
+                { "name": "Conversion of galvanometer into voltmeter" }
               ]
             },
             {
@@ -1063,7 +1365,20 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Magnetism" },
+                { "name": "Current loop as magnetic dipole" },
+                { "name": "Magnetic dipole moment" },
+                { "name": "Bar magnet as equivalent solenoid" },
+                { "name": "Magnetic field lines" },
+                { "name": "Magnetic field due to magnetic dipole along axis" },
+                { "name": "Magnetic field due to magnetic dipole perpendicular to axis" },
+                { "name": "Torque on magnetic dipole" },
+                { "name": "Magnetic Materials" },
+                { "name": "Paramagnetic substances" },
+                { "name": "Diamagnetic substances" },
+                { "name": "Ferromagnetic substances" },
+                { "name": "Effect of temperature on magnetic properties" }
               ]
             }
           ]
@@ -1109,7 +1424,16 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Electromagnetic Induction" },
+                { "name": "Electromagnetic induction" },
+                { "name": "Faraday's law" },
+                { "name": "Induced EMF" },
+                { "name": "Induced current" },
+                { "name": "Lenz's law" },
+                { "name": "Eddy currents" },
+                { "name": "Self inductance" },
+                { "name": "Mutual inductance" }
               ]
             },
             {
@@ -1148,7 +1472,23 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Alternating Current" },
+                { "name": "Alternating current" },
+                { "name": "Peak value of AC" },
+                { "name": "RMS value of AC" },
+                { "name": "Peak value of voltage" },
+                { "name": "RMS value of voltage" },
+                { "name": "Reactance" },
+                { "name": "Impedance" },
+                { "name": "AC Circuits" },
+                { "name": "LCR series circuit" },
+                { "name": "Resonance" },
+                { "name": "Power in AC circuits" },
+                { "name": "Wattless current" },
+                { "name": "AC Devices" },
+                { "name": "AC generator" },
+                { "name": "Transformer" }
               ]
             }
           ]
@@ -1194,7 +1534,21 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Displacement current" },
+                { "name": "Electromagnetic waves" },
+                { "name": "Characteristics of electromagnetic waves" },
+                { "name": "Transverse nature of electromagnetic waves" },
+                { "name": "Electromagnetic Spectrum" },
+                { "name": "Radio waves" },
+                { "name": "Microwaves" },
+                { "name": "Infrared waves" },
+                { "name": "Visible light" },
+                { "name": "Ultraviolet rays" },
+                { "name": "X-rays" },
+                { "name": "Gamma rays" },
+                { "name": "Applications" },
+                { "name": "Applications of electromagnetic waves" }
               ]
             }
           ]
@@ -1240,7 +1594,27 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Ray Optics" },
+                { "name": "Reflection of light" },
+                { "name": "Spherical mirrors" },
+                { "name": "Mirror formula" },
+                { "name": "Refraction of light at plane surfaces" },
+                { "name": "Refraction at spherical surfaces" },
+                { "name": "Thin lens formula" },
+                { "name": "Lens maker formula" },
+                { "name": "Total internal reflection" },
+                { "name": "Applications of total internal reflection" },
+                { "name": "Magnification" },
+                { "name": "Power of lens" },
+                { "name": "Combination of thin lenses in contact" },
+                { "name": "Refraction through prism" },
+                { "name": "Optical Instruments" },
+                { "name": "Microscope" },
+                { "name": "Astronomical telescope" },
+                { "name": "Reflecting telescope" },
+                { "name": "Refracting telescope" },
+                { "name": "Magnifying power" }
               ]
             },
             {
@@ -1279,7 +1653,25 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Wave Optics" },
+                { "name": "Wavefront" },
+                { "name": "Huygens principle" },
+                { "name": "Laws of reflection using Huygens principle" },
+                { "name": "Laws of refraction using Huygens principle" },
+                { "name": "Interference" },
+                { "name": "Young's double slit experiment" },
+                { "name": "Fringe width" },
+                { "name": "Coherent sources" },
+                { "name": "Sustained interference" },
+                { "name": "Diffraction and Polarization" },
+                { "name": "Diffraction due to single slit" },
+                { "name": "Width of central maximum" },
+                { "name": "Polarization" },
+                { "name": "Plane polarized light" },
+                { "name": "Brewster's law" },
+                { "name": "Uses of polarized light" },
+                { "name": "Polaroids" }
               ]
             }
           ]
@@ -1325,7 +1717,16 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Dual nature of radiation" },
+                { "name": "Photoelectric effect" },
+                { "name": "Hertz observations" },
+                { "name": "Lenard observations" },
+                { "name": "Einstein's photoelectric equation" },
+                { "name": "Particle nature of light" },
+                { "name": "Matter waves" },
+                { "name": "Wave nature of particles" },
+                { "name": "de Broglie relation" }
               ]
             }
           ]
@@ -1371,7 +1772,13 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Atomic Models" },
+                { "name": "Alpha particle scattering experiment" },
+                { "name": "Rutherford model of atom" },
+                { "name": "Bohr model of atom" },
+                { "name": "Energy levels" },
+                { "name": "Hydrogen spectrum" }
               ]
             },
             {
@@ -1410,7 +1817,17 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Nuclei" },
+                { "name": "Composition of nucleus" },
+                { "name": "Size of nucleus" },
+                { "name": "Atomic masses" },
+                { "name": "Mass-energy relation" },
+                { "name": "Mass defect" },
+                { "name": "Binding energy per nucleon" },
+                { "name": "Variation of binding energy with mass number" },
+                { "name": "Nuclear fission" },
+                { "name": "Nuclear fusion" }
               ]
             }
           ]
@@ -1481,7 +1898,24 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Semiconductors" },
+                { "name": "Semiconductor diode" },
+                { "name": "I-V characteristics in forward bias" },
+                { "name": "I-V characteristics in reverse bias" },
+                { "name": "Diode as rectifier" },
+                { "name": "Electronic Devices" },
+                { "name": "LED" },
+                { "name": "Photodiode" },
+                { "name": "Solar cell" },
+                { "name": "Zener diode" },
+                { "name": "Zener diode as voltage regulator" },
+                { "name": "Logic Gates" },
+                { "name": "OR gate" },
+                { "name": "AND gate" },
+                { "name": "NOT gate" },
+                { "name": "NAND gate" },
+                { "name": "NOR gate" }
               ]
             }
           ]
@@ -1552,7 +1986,49 @@
                       ]
                     }
                   ]
-                }
+                },
+                { "name": "Measurement Instruments" },
+                { "name": "Vernier calipers" },
+                { "name": "Internal diameter" },
+                { "name": "External diameter" },
+                { "name": "Depth of vessel" },
+                { "name": "Screw gauge" },
+                { "name": "Thickness of sheet" },
+                { "name": "Diameter of wire" },
+                { "name": "Mechanics Experiments" },
+                { "name": "Simple pendulum" },
+                { "name": "Dissipation of energy" },
+                { "name": "Graph between square of amplitude and time" },
+                { "name": "Metre scale" },
+                { "name": "Mass of object using principle of moments" },
+                { "name": "Young's modulus of elasticity of metallic wire" },
+                { "name": "Fluid Mechanics Experiments" },
+                { "name": "Surface tension of water by capillary rise" },
+                { "name": "Effect of detergents on surface tension" },
+                { "name": "Coefficient of viscosity using terminal velocity" },
+                { "name": "Sound and Heat Experiments" },
+                { "name": "Speed of sound using resonance tube" },
+                { "name": "Specific heat capacity of: Solid" },
+                { "name": "Specific heat capacity of: Liquid" },
+                { "name": "Electricity Experiments" },
+                { "name": "Resistivity using metre bridge" },
+                { "name": "Resistance using Ohm's law" },
+                { "name": "Resistance and figure of merit of galvanometer" },
+                { "name": "Optics Experiments" },
+                { "name": "Focal length of: Convex mirror" },
+                { "name": "Focal length of: Concave mirror" },
+                { "name": "Focal length of: Convex lens" },
+                { "name": "Prism experiment" },
+                { "name": "Angle of deviation vs angle of incidence graph" },
+                { "name": "Refractive index using travelling microscope" },
+                { "name": "Electronics Experiments" },
+                { "name": "Characteristics of p-n junction diode" },
+                { "name": "Characteristics of Zener diode" },
+                { "name": "Reverse breakdown voltage of Zener diode" },
+                { "name": "Identification of: Diode" },
+                { "name": "Identification of: LED" },
+                { "name": "Identification of: Resistor" },
+                { "name": "Identification of: Capacitor" }
               ]
             }
           ]

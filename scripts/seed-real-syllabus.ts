@@ -8,27 +8,26 @@ import { createClient } from "@supabase/supabase-js";
 dotenv.config({ path: path.join(process.cwd(), ".env.local") });
 
 interface Concept {
-  id: string;
+  id?: string;
   name: string;
-  slug: string;
+  slug?: string;
   description?: string;
   formula?: string;
 }
 interface Subtopic {
-  id: string;
+  id?: string;
   name: string;
-  slug: string;
-  concepts: Concept[];
+  slug?: string;
+  concepts?: Concept[];
 }
 interface Topic {
-  id: string;
   name: string;
-  slug: string;
-  topic_weightage: number;
-  difficulty: number;
-  study_type: string;
-  estimated_study_minutes: number;
-  pyq_frequency: number;
+  slug?: string;
+  topic_weightage?: number;
+  difficulty?: number;
+  study_type?: string;
+  estimated_study_minutes?: number;
+  pyq_frequency?: number;
   subtopics?: Subtopic[];
 }
 interface Chapter {
@@ -42,7 +41,7 @@ interface Chapter {
   difficulty: number;
   study_type: string;
   ncert_references: string[];
-  topics: Topic[];
+  topics: Array<Topic | string>;
 }
 interface Unit {
   id: string;
@@ -215,7 +214,12 @@ async function seedSyllabus() {
           // Process topics
           const chapterTopics = chapter.topics || [];
           for (const topic of chapterTopics) {
-            const topicSlug = topic.slug;
+            const topicObj =
+              typeof topic === "string"
+                ? ({ name: topic } as Topic)
+                : (topic as Topic);
+            const topicName = topicObj.name?.trim() || "Untitled Topic";
+            const topicSlug = topicObj.slug || generateSlug(topicName);
             const topicUniqueKey = `${chapterSlug}::${topicSlug}`;
             // Check for duplicate topic
             if (seenSlugs.has(topicUniqueKey)) {
@@ -224,8 +228,12 @@ async function seedSyllabus() {
             }
             seenSlugs.add(topicUniqueKey);
             const normalizedTopicStudyType = normalizeStudyType(
-              topic.study_type
+              topicObj.study_type || chapter.study_type
             );
+            const topicWeightage = Number(topicObj.topic_weightage ?? 1);
+            const topicDifficulty = Number(topicObj.difficulty ?? chapter.difficulty ?? 2);
+            const estimatedMinutes = Number(topicObj.estimated_study_minutes ?? 45);
+            const pyqFrequency = Number(topicObj.pyq_frequency ?? 2);
             // Insert topic
             const { data: topicData, error: topicError } = await supabase
               .from("topics")
@@ -233,14 +241,14 @@ async function seedSyllabus() {
                 {
                   chapter_id: chapterId,
                   slug: topicSlug,
-                  name: topic.name,
-                  summary: `${topic.name} - estimated ${topic.estimated_study_minutes} minutes`,
-                  estimated_minutes: topic.estimated_study_minutes,
-                  difficulty: topic.difficulty,
-                  neet_weightage: topic.topic_weightage,
-                  topic_weightage: topic.topic_weightage,
+                  name: topicName,
+                  summary: `${topicName} - estimated ${estimatedMinutes} minutes`,
+                  estimated_minutes: estimatedMinutes,
+                  difficulty: topicDifficulty,
+                  neet_weightage: topicWeightage,
+                  topic_weightage: topicWeightage,
                   study_type: normalizedTopicStudyType,
-                  pyq_frequency: topic.pyq_frequency,
+                  pyq_frequency: pyqFrequency,
                   position: 0,
                 },
                 { onConflict: "chapter_id,slug" }
@@ -249,7 +257,7 @@ async function seedSyllabus() {
               .single();
             if (topicError) {
               console.error(
-                `❌ Error inserting topic ${topic.name}:`,
+                `❌ Error inserting topic ${topicName}:`,
                 topicError
               );
               continue;
@@ -257,9 +265,10 @@ async function seedSyllabus() {
             stats.topics++;
             const topicId = topicData.id;
             // Process subtopics (flatten into concepts)
-            if (topic.subtopics) {
-              for (const subtopic of topic.subtopics) {
-                for (const concept of subtopic.concepts) {
+            if (topicObj.subtopics) {
+              for (const subtopic of topicObj.subtopics) {
+                const concepts = subtopic.concepts ?? [];
+                for (const concept of concepts) {
                   const conceptSlug = concept.slug || generateSlug(concept.name);
                   const conceptUniqueKey = `${topicSlug}::${conceptSlug}`;
                   // Check for duplicate concept
